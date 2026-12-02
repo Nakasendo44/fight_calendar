@@ -5,15 +5,15 @@
       "promoteur": "Zuffa Boxing",
       "date_iso": "2026-12-04",
       "date_paris": "Vendredi 04/12/2026",
-      "lieu": "The Venue, Riyadh, Saudi Arabia",
+      "lieu": "The Venue, Riyad, Arabie Saoudite",
       "url_officielle": "https://www.ufc.com/zuffaboxing",
       "poster_url": "logos/zuffa%20boxing.webp",
       "heure_debut_paris": "18h00",
       "heure_ringwalk_paris": "vers 22h30",
       "diffuseur_origine": "Sky Sports / Paramount+",
       "diffuseur_france": "DAZN France",
-      "enjeu_principal": "Inaugural defense of crown",
-      "presentation": "Aaron McKenna makes the inaugural defense of his crown against Latvia's unbeaten, world-ranked contender Jevgenijs Aleksejevs in Riyadh.",
+      "enjeu_principal": "Inaugural defense of the crown for Aaron McKenna against Jevgenijs Aleksejevs",
+      "presentation": "Aaron McKenna defends his crown for the first time against unbeaten Latvian contender Jevgenijs Aleksejevs in Riyadh, featuring a stacked co-feature and undercard.",
       "combats": [
         {
           "statut": "Main Event",
@@ -23,9 +23,33 @@
           "combattant_b": "Jevgenijs Aleksejevs",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "N/C",
+          "categorie_kg": "Moyens (-72,6 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "Inaugural defense of the crown featuring undefeated contender Aleksejevs."
+          "enjeu_et_analyse": "Inaugural title defence for McKenna against the undefeated Latvian challenger."
+        },
+        {
+          "statut": "Co-Main Event",
+          "combattant_a": "Jack Massey",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Andrew Tabiti",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Lourds-légers (-90,7 kg)",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Cruiserweight explosive showdown."
+        },
+        {
+          "statut": "Main Card",
+          "combattant_a": "Zak Chelli",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Jesse Hart",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Mi-lourds (-79,4 kg)",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Light heavyweight clash."
         }
       ]
     },
@@ -34,15 +58,15 @@
       "promoteur": "Matchroom Boxing",
       "date_iso": "2026-12-05",
       "date_paris": "Samedi 05/12/2026",
-      "lieu": "Civic Hall, Wolverhampton, UK",
+      "lieu": "Civic Hall (The Halls), Wolverhampton, Royaume-Uni",
       "url_officielle": "https://www.matchroomboxing.com/events/walker-vs-rocha/",
       "poster_url": "logos/matchroom.png",
       "heure_debut_paris": "19h00",
       "heure_ringwalk_paris": "vers 23h00",
       "diffuseur_origine": "DAZN",
       "diffuseur_france": "DAZN France",
-      "enjeu_principal": "WBA World Title Eliminator",
-      "presentation": "Conah Walker returns to Wolverhampton in a high-stakes WBA World title eliminator against Alexis Rocha, live on DAZN.",
+      "enjeu_principal": "WBA World Title Eliminator (-66,7 kg)",
+      "presentation": "Conah Walker returns to Wolverhampton to face Alexis Rocha in a high-stakes WBA world title eliminator, supported by a packed Matchroom undercard.",
       "combats": [
         {
           "statut": "Main Event",
@@ -54,7 +78,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Welters (-66,7 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "WBA World title eliminator featuring two elite welterweights."
+          "enjeu_et_analyse": "WBA World Title Eliminator between two elite welterweights."
         },
         {
           "statut": "Co-Main Event",
@@ -66,7 +90,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Mouches (-50,8 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Explosive clash in the flyweight division."
+          "enjeu_et_analyse": "Explosive flyweight test for Yafai."
         },
         {
           "statut": "Undercard",
@@ -74,11 +98,11 @@
           "palmares_a": "7-0-0, 6 KOs",
           "taille_a": "N/C",
           "combattant_b": "Tori-Ellis Willetts",
-          "palmares_b": "7-2-0, 1 KOs",
+          "palmares_b": "7-2-0, 1 KO",
           "taille_b": "N/C",
-          "categorie_kg": "Super-plumes (-59,0 kg)",
+          "categorie_kg": "Super-coqs (-55,3 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Women's undercard bout."
+          "enjeu_et_analyse": "Women's division clash."
         },
         {
           "statut": "Undercard",
@@ -90,7 +114,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Super-welters (-69,9 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Prospect showdown."
+          "enjeu_et_analyse": "Prospect battle."
         },
         {
           "statut": "Undercard",
@@ -102,7 +126,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Super-légers (-63,5 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Developmental fight."
+          "enjeu_et_analyse": "Comeback fight."
         },
         {
           "statut": "Undercard",
@@ -110,11 +134,11 @@
           "palmares_a": "4-0-0, 2 KOs",
           "taille_a": "N/C",
           "combattant_b": "Fernando Morillo",
-          "palmares_b": "3-3-0, 1 KOs",
+          "palmares_b": "3-3-0, 1 KO",
           "taille_b": "N/C",
-          "categorie_kg": "Moyens (-72,6 kg)",
+          "categorie_kg": "Super-légers (-63,5 kg)",
           "rounds": "6 rounds",
-          "enjeu_et_analyse": "Undercard action."
+          "enjeu_et_analyse": "Undercard match."
         },
         {
           "statut": "Undercard",
@@ -122,184 +146,155 @@
           "palmares_a": "3-0-0, 2 KOs",
           "taille_a": "N/C",
           "combattant_b": "Giulio Fiorillo",
-          "palmares_b": "4-8-0, 0 KOs",
+          "palmares_b": "4-8-0, 0 KO",
           "taille_b": "N/C",
           "categorie_kg": "Légers (-61,2 kg)",
           "rounds": "4 rounds",
-          "enjeu_et_analyse": "Young prospects."
+          "enjeu_et_analyse": "Young prospect test."
         },
         {
           "statut": "Undercard",
           "combattant_a": "Adam Maca",
           "palmares_a": "8-0-0, 6 KOs",
           "taille_a": "N/C",
-          "combattant_b": "Alejandro morales Chazaro",
+          "combattant_b": "Alejandro Morales Chazaro",
           "palmares_b": "9-10-2, 5 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Super-légers (-63,5 kg)",
+          "categorie_kg": "Plumes (-57,2 kg)",
           "rounds": "6 rounds",
-          "enjeu_et_analyse": "Undercard bout."
+          "enjeu_et_analyse": "Featherweight test."
         },
         {
           "statut": "Undercard",
           "combattant_a": "Louie Ward",
-          "palmares_a": "3-0-0, 1 KOs",
+          "palmares_a": "3-0-0, 1 KO",
           "taille_a": "N/C",
           "combattant_b": "James Francis",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Mi-lourds (-79,4 kg)",
+          "categorie_kg": "Moyens (-72,6 kg)",
           "rounds": "4 rounds",
-          "enjeu_et_analyse": "Opening fight."
+          "enjeu_et_analyse": "Opening bout."
         }
       ]
     }
   ],
   "boxe-japon": [
     {
-      "nom_gala": "U-NEXT BOXING.7 : Masuda vs. Tsutsumi",
-      "promoteur": "U-NEXT Boxing",
-      "date_iso": "2026-11-29",
-      "date_paris": "Dimanche 29/11/2026",
-      "lieu": "Tokyo, Japon",
-      "url_officielle": "https://boxmob.jp",
-      "poster_url": "logos/teiken.svg",
-      "heure_debut_paris": "08h00",
-      "heure_ringwalk_paris": "vers 12h00",
-      "diffuseur_origine": "U-NEXT",
-      "diffuseur_france": "U-NEXT",
-      "enjeu_principal": "Championnat du monde WBA des poids coqs (-53,5 kg)",
-      "presentation": "Réunion majeure au Japon comprenant un triple championnat du monde, marquant notamment la défense victorieuse du titre WBA par Riku Masuda face à Seiya Tsutsumi dans un combat intense.",
-      "combats": [
-        {
-          "statut": "Main Event",
-          "combattant_a": "Riku Masuda",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Seiya Tsutsumi",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "-53,5 kg",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Combat revanche très disputé pour le titre mondial WBA des poids coqs."
-        },
-        {
-          "statut": "Co-Main Event",
-          "combattant_a": "Kenshiro Teraji",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Amador",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "-48,9 kg",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Affrontement international de premier plan conclu par une victoire avant la limite."
-        },
-        {
-          "statut": "Main Card",
-          "combattant_a": "Yuri Akui Seigo",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "David Jimenez",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "-50,8 kg",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Championnat du monde IBF des poids mouches."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Agit Kabayel",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Nelson Hysa",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids super-moyens (-76,2 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Championnat international."
-        }
-      ]
-    },
-    {
-      "nom_gala": "Teraji vs. Amador & Himenez vs. Akuai & Masuda vs. Tsutsumi",
-      "promoteur": "Teiken Promotions",
-      "date_iso": "2026-11-29",
-      "date_paris": "Dimanche 29/11/2026",
-      "lieu": "Ryogoku Kokugikan, Tokyo, Japon",
-      "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/ohashi.png",
-      "heure_debut_paris": "08h00",
-      "heure_ringwalk_paris": "vers 12h00 (estimation)",
-      "diffuseur_origine": "Lemino / Prime Video",
-      "diffuseur_france": "N/C",
-      "enjeu_principal": "Triple championnat mondial et unification OPBF/WBO-AP au Japon",
-      "presentation": "Une soirée historique au Ryogoku Kokugikan de Tokyo proposant un triple championnat majeur avec les figures de la boxe nippone.",
-      "combats": [
-        {
-          "statut": "Main Event",
-          "combattant_a": "Kenshiro Teraji",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Haciel Amador",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Bantamweight (-53,5 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Championnat du monde WBA des poids coqs entre le prodige japonais et son opposant international."
-        },
-        {
-          "statut": "Co-Main Event",
-          "combattant_a": "David Jimenez",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Seigo Yuri Akui",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Super-flyweight (-52,2 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Choc pour le titre mondial WBO des super-mouches avec de superbes enjeux tactiques."
-        },
-        {
-          "statut": "Main Card",
-          "combattant_a": "Riku Masuda",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Seiya Tsutsumi",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Minimumweight (-47,6 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Unification OPBF et WBO-AP."
-        }
-      ]
-    },
-    {
-      "nom_gala": "Dynamic Glove : Mizukoshi vs. Saban",
-      "promoteur": "Teiken Promotions",
+      "nom_gala": "Tomu Mizokoshi vs. Mark Saban",
+      "promoteur": "JBC / Korakuen Hall",
       "date_iso": "2026-12-02",
       "date_paris": "Mercredi 02/12/2026",
       "lieu": "Korakuen Hall, Tokyo, Japon",
-      "url_officielle": "https://boxmob.jp",
-      "poster_url": "logos/ohashi.png",
+      "url_officielle": "https://boxmob.jp/sp/schedule/",
+      "poster_url": "logos/boxe-japon.svg",
       "heure_debut_paris": "10h00",
-      "heure_ringwalk_paris": "vers 12h30",
-      "diffuseur_origine": "Lemino",
-      "diffuseur_france": "N/C",
-      "enjeu_principal": "Match d'unification OPBF et WBO Asia-Pacific des poids mi-mouches (-48,9 kg)",
-      "presentation": "Unification régionale d'envergure organisée au mythique Korakuen Hall de Tokyo entre Tomu Mizukoshi et Mark Saban.",
+      "heure_ringwalk_paris": "vers 13h00",
+      "diffuseur_origine": "N/C",
+      "diffuseur_france": "Aucun",
+      "enjeu_principal": "Titre vacant OPBF Featherweight (-57,1 kg)",
+      "presentation": "Combat pour le titre vacant de la fédération OPBF au Korakuen Hall. Un duel crucial pour le classement régional des poids plumes.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Tomu Mizukoshi",
+          "combattant_a": "Tomu Mizokoshi",
           "palmares_a": "N/C",
           "taille_a": "N/C",
           "combattant_b": "Mark Saban",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "-48,9 kg",
+          "categorie_kg": "Plumes (-57,1 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "Unification des ceintures OPBF et WBO Asia-Pacific."
+          "enjeu_et_analyse": "Combat pour le titre vacant OPBF. Mizokoshi cherche à s'imposer face à Saban."
+        }
+      ]
+    },
+    {
+      "nom_gala": "Kazuki Nakajima vs. Ryuto Owan",
+      "promoteur": "Ohashi Promotions",
+      "date_iso": "2026-12-03",
+      "date_paris": "Jeudi 03/12/2026",
+      "lieu": "Korakuen Hall, Tokyo, Japon",
+      "url_officielle": "https://boxmob.jp/sp/schedule/",
+      "poster_url": "logos/ohashi.png",
+      "heure_debut_paris": "09h00",
+      "heure_ringwalk_paris": "vers 12h30",
+      "diffuseur_origine": "Lemino",
+      "diffuseur_france": "Aucun",
+      "enjeu_principal": "Unification des titres OPBF et WBO-AP Poids Minis (-47,6 kg)",
+      "presentation": "Gala majeur au Korakuen Hall avec une unification de titres régionaux. Les deux boxeurs visent une ascension mondiale.",
+      "combats": [
+        {
+          "statut": "Main Event",
+          "combattant_a": "Kazuki Nakajima",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Ryuto Owan",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Minis (-47,6 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Unification des ceintures OPBF et WBO-AP. Duel tactique entre deux espoirs nippons."
+        },
+        {
+          "statut": "Co-Main Event",
+          "combattant_a": "Takeo Kitano",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Joseph Sumabon",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Moyens (-72,5 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Titre OPBF en jeu pour Kitano face à Sumabon."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Baek Ha-so",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Mikio Sakai",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Super-plumes (-58,9 kg)",
+          "rounds": "8 rounds",
+          "enjeu_et_analyse": "Finale du tournoi et éliminatoire japonaise."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Kai Watanabe",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Riku Kitani",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Super-légers (-63,5 kg)",
+          "rounds": "8 rounds",
+          "enjeu_et_analyse": "Éliminatoire japonaise pour le titre national."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Kotaro Sekine",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Shota Tashita",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Cruisers (-90,7 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Combat pour l'unification mondiale des poids lourds-légers."
+        },
+        {
+          "statut": "Main Card",
+          "combattant_a": "Haso Bek",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Mikio Sakai",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Plumes (-57,2 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Championnat OPBF."
         }
       ]
     },
@@ -381,67 +376,60 @@
       ]
     },
     {
-      "nom_gala": "Nakajima Kazuki vs. Owana Ryuto",
+      "nom_gala": "Aaron McKenna vs. Evgeny Alexeev",
       "promoteur": "Teiken Promotions",
-      "date_iso": "2026-12-03",
-      "date_paris": "Jeudi 03/12/2026",
-      "lieu": "Korakuen Hall, Tokyo, Japon",
+      "date_iso": "2026-12-04",
+      "date_paris": "Vendredi 04/12/2026",
+      "lieu": "Tokyo, Japon",
       "url_officielle": "https://boxmob.jp/sp/schedule/",
       "poster_url": "logos/teiken.svg",
-      "heure_debut_paris": "10h00",
-      "heure_ringwalk_paris": "vers 13h00",
-      "diffuseur_origine": "Prime Video Boxing",
-      "diffuseur_france": "N/C",
-      "enjeu_principal": "Unification des titres OPBF et WBO-AP Minima-poids (-47,6 kg)",
-      "presentation": "Une grande soirée de boxe au Korakuen Hall de Tokyo mettant en vedette des combats de championnat et des tournois nationaux.",
+      "heure_debut_paris": "11h00",
+      "heure_ringwalk_paris": "vers 14h00",
+      "diffuseur_origine": "Prime Video",
+      "diffuseur_france": "Aucun",
+      "enjeu_principal": "Titre mondial WBA Poids Moyens (-72,5 kg)",
+      "presentation": "Teiken Promotions organise ce choc mondial pour la ceinture WBA des poids moyens.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Kazuki Nakajima",
+          "combattant_a": "Aaron McKenna",
           "palmares_a": "N/C",
           "taille_a": "N/C",
-          "combattant_b": "Ryuto Owana",
+          "combattant_b": "Evgeny Alexeev",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Paille (-47,6 kg)",
+          "categorie_kg": "Moyens (-72,5 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "Combat d'unification des ceintures OPBF et WBO Asia-Pacific."
-        },
+          "enjeu_et_analyse": "Combat pour le titre mondial WBA. McKenna favori face à Alexeev."
+        }
+      ]
+    },
+    {
+      "nom_gala": "Reito Takahashi vs. Teeranan Martsaree",
+      "promoteur": "JBC / Korakuen Hall",
+      "date_iso": "2026-12-05",
+      "date_paris": "Samedi 05/12/2026",
+      "lieu": "Korakuen Hall, Tokyo, Japon",
+      "url_officielle": "https://boxmob.jp/sp/schedule/",
+      "poster_url": "logos/boxe-japon.svg",
+      "heure_debut_paris": "10h30",
+      "heure_ringwalk_paris": "vers 13h30",
+      "diffuseur_origine": "N/C",
+      "diffuseur_france": "Aucun",
+      "enjeu_principal": "Titre national Japon Poids Légers (-61,2 kg)",
+      "presentation": "Défense de titre national au Korakuen Hall entre Takahashi et Martsaree.",
+      "combats": [
         {
-          "statut": "Co-Main Event",
-          "combattant_a": "Kotaro Sekine",
+          "statut": "Main Event",
+          "combattant_a": "Reito Takahashi",
           "palmares_a": "N/C",
           "taille_a": "N/C",
-          "combattant_b": "Shota Tashita",
+          "combattant_b": "Teeranan Martsaree",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Super-plumes (-59,0 kg)",
-          "rounds": "8 rounds",
-          "enjeu_et_analyse": "Finale du tournoi à 10 millions de yens."
-        },
-        {
-          "statut": "Main Card",
-          "combattant_a": "Haso Bek",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Mikio Sakai",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Plumes (-57,2 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Championnat OPBF."
-        },
-        {
-          "statut": "Main Card",
-          "combattant_a": "Takeuro Kitano",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Joseph Smabon",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Super-légers (-63,5 kg)",
-          "rounds": "8 rounds",
-          "enjeu_et_analyse": "Éliminatoire Japon."
+          "categorie_kg": "Légers (-61,2 kg)",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Takahashi défend son titre national face au challenger thaïlandais."
         }
       ]
     },
@@ -483,6 +471,59 @@
           "categorie_kg": "Lightweight (-61,2 kg)",
           "rounds": "10 rounds",
           "enjeu_et_analyse": "Championnat du Japon des poids légers."
+        }
+      ]
+    },
+    {
+      "nom_gala": "David Benavidez vs. Michal Cieslak",
+      "promoteur": "Teiken Promotions",
+      "date_iso": "2026-12-06",
+      "date_paris": "Dimanche 06/12/2026",
+      "lieu": "Tokyo, Japon",
+      "url_officielle": "https://boxmob.jp/sp/schedule/",
+      "poster_url": "logos/teiken.svg",
+      "heure_debut_paris": "09h00",
+      "heure_ringwalk_paris": "vers 12h00",
+      "diffuseur_origine": "Prime Video",
+      "diffuseur_france": "Aucun",
+      "enjeu_principal": "Éliminatoire IBF Poids Plumes (-57,1 kg)",
+      "presentation": "Gala international organisé par Teiken au Japon avec des enjeux mondiaux IBF.",
+      "combats": [
+        {
+          "statut": "Main Event",
+          "combattant_a": "David Benavidez",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Michal Cieslak",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Plumes (-57,1 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Éliminatoire mondiale IBF. Duel de puissance entre Benavidez et Cieslak."
+        },
+        {
+          "statut": "Co-Main Event",
+          "combattant_a": "Luis Reynaldo Nunez",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Toshiki Shimomachi",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Légers (-61,2 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Titre WBO-AP en jeu pour Nunez contre Shimomachi."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Shinnosuke Saito",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Naoya Nishihata",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Super-welters (-69,8 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Titre mondial IBF en jeu."
         }
       ]
     },
@@ -530,7 +571,7 @@
   ],
   "ufc": [
     {
-      "nom_gala": "UFC Fight Night: Adesanya vs Magomedov",
+      "nom_gala": "UFC Fight Night: Adesanya vs. Magomedov",
       "promoteur": "UFC",
       "date_iso": "2026-12-05",
       "date_paris": "Samedi 05/12/2026",
@@ -538,11 +579,11 @@
       "url_officielle": "https://www.ufc.com/events",
       "poster_url": "logos/ufc.png",
       "heure_debut_paris": "16h00",
-      "heure_ringwalk_paris": "vers 21h00",
+      "heure_ringwalk_paris": "vers 19h00",
       "diffuseur_origine": "ESPN+ / UFC Fight Pass",
       "diffuseur_france": "RMC Sport / UFC Fight Pass",
-      "enjeu_principal": "Israel Adesanya vs. Shara Magomedov en poids moyens",
-      "presentation": "L'UFC pose ses valises à Riyadh en Arabie Saoudite pour un choc au sommet entre l'ancien champion des poids moyens Israel Adesanya et le redoutable Shara Magomedov. Une carte XXL comprenant 13 combats officiels.",
+      "enjeu_principal": "Israel Adesanya vs. Shara Magomedov",
+      "presentation": "Événement officiel UFC Fight Night programmé à l'ANB Arena de Riyadh avec un choc très attendu entre l'ancien champion des poids moyens Israel Adesanya et le redoutable Shara Magomedov, soutenu par une carte complète de 14 combats.",
       "combats": [
         {
           "statut": "Main Event",
@@ -552,9 +593,9 @@
           "combattant_b": "Shara Magomedov",
           "palmares_b": "17-1-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids moyens (-83,9 kg)",
+          "categorie_kg": "-83,9 kg",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Choc explosif entre l'expérimenté ancien champion Adesanya et le virevoltant striker invaincu Magomedov."
+          "enjeu_et_analyse": "Choc explosif chez les poids moyens entre l'ancien roi de la catégorie Israel Adesanya et le fantasque Shara Magomedov."
         },
         {
           "statut": "Co-Main Event",
@@ -564,9 +605,9 @@
           "combattant_b": "Ian Machado Garry",
           "palmares_b": "17-2-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids mi-moyens (-77,1 kg)",
+          "categorie_kg": "-77,1 kg",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Affrontement stratégique entre un ancien champion dominant et un prodige irlandais en quête de sommet."
+          "enjeu_et_analyse": "Affrontement stratégique et de haut vol dans la division des poids mi-moyens."
         },
         {
           "statut": "Main Card",
@@ -576,9 +617,9 @@
           "combattant_b": "Luke Riley",
           "palmares_b": "14-0-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids plumes (-65,8 kg)",
+          "categorie_kg": "-65,8 kg",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Duel intense."
+          "enjeu_et_analyse": "Combat de prospect en poids plumes."
         },
         {
           "statut": "Main Card",
@@ -588,9 +629,9 @@
           "combattant_b": "Islam Dulatov",
           "palmares_b": "12-1-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids mi-moyens (-77,1 kg)",
+          "categorie_kg": "-77,1 kg",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Guerre explosive."
+          "enjeu_et_analyse": "Duel explosif en poids mi-moyens."
         },
         {
           "statut": "Main Card",
@@ -600,9 +641,9 @@
           "combattant_b": "Akbar Abdullaev",
           "palmares_b": "14-0-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids plumes (-65,8 kg)",
+          "categorie_kg": "-65,8 kg",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Choc d'invincibilité."
+          "enjeu_et_analyse": "Affrontement très prometteur chez les poids plumes."
         },
         {
           "statut": "Main Card",
@@ -612,9 +653,9 @@
           "combattant_b": "Magomed Tuchalov",
           "palmares_b": "7-0-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids mi-lourds (-93,0 kg)",
+          "categorie_kg": "-93,0 kg",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Test de puissance."
+          "enjeu_et_analyse": "Gros test en perspective chez les lourds-légers."
         },
         {
           "statut": "Prelims",
@@ -624,9 +665,9 @@
           "combattant_b": "Ivan Gnizditskiy",
           "palmares_b": "7-0-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids mi-lourds (-93,0 kg)",
+          "categorie_kg": "-93,0 kg",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Explosion assurée."
+          "enjeu_et_analyse": "Combat préliminaire des lourds-légers."
         },
         {
           "statut": "Prelims",
@@ -636,9 +677,9 @@
           "combattant_b": "Hecher Sosa",
           "palmares_b": "15-1-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids coqs (-61,2 kg)",
+          "categorie_kg": "-56,7 kg",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Combat technique."
+          "enjeu_et_analyse": "Affrontement en poids mouches."
         },
         {
           "statut": "Prelims",
@@ -648,9 +689,9 @@
           "combattant_b": "Elves Brener",
           "palmares_b": "17-6-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids légers (-70,3 kg)",
+          "categorie_kg": "-70,3 kg",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Guerre tactique."
+          "enjeu_et_analyse": "Combat intense chez les poids légers."
         },
         {
           "statut": "Prelims",
@@ -660,9 +701,9 @@
           "combattant_b": "Modestino Rodrigues",
           "palmares_b": "8-1-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids moyens (-83,9 kg)",
+          "categorie_kg": "-83,9 kg",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Représentant français."
+          "enjeu_et_analyse": "Duel européen en poids moyens."
         },
         {
           "statut": "Prelims",
@@ -672,9 +713,9 @@
           "combattant_b": "Jafel Filho",
           "palmares_b": "17-5-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids mouches (-56,7 kg)",
+          "categorie_kg": "-56,7 kg",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Style agressif."
+          "enjeu_et_analyse": "Opposition explosive en poids mouches."
         },
         {
           "statut": "Prelims",
@@ -684,9 +725,9 @@
           "combattant_b": "Pavel Andrusca",
           "palmares_b": "9-0-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids coqs (-61,2 kg)",
+          "categorie_kg": "-61,2 kg",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Jeunes talents."
+          "enjeu_et_analyse": "Duel d'invaincus en coqs."
         },
         {
           "statut": "Prelims",
@@ -696,9 +737,21 @@
           "combattant_b": "Marco Tulio",
           "palmares_b": "14-3-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids moyens (-83,9 kg)",
+          "categorie_kg": "-83,9 kg",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Combat de clôture des préliminaires."
+          "enjeu_et_analyse": "affrontement tactique chez les moyens."
+        },
+        {
+          "statut": "Prelims",
+          "combattant_a": "Robert Bryczek",
+          "palmares_a": "18-8-0",
+          "taille_a": "N/C",
+          "combattant_b": "Anvarbek Daniyalbekov",
+          "palmares_b": "8-0-0",
+          "taille_b": "N/C",
+          "categorie_kg": "-83,9 kg",
+          "rounds": "3 rounds",
+          "enjeu_et_analyse": "Bagarre ouverte en poids moyens."
         },
         {
           "statut": "Main Card",
@@ -727,10 +780,10 @@
       "poster_url": "logos/bkfc.png",
       "heure_debut_paris": "02h00",
       "heure_ringwalk_paris": "vers 05h00 (estimation)",
-      "diffuseur_origine": "BKFC App",
+      "diffuseur_origine": "BKFC App / TrillerTV",
       "diffuseur_france": "BKFC App / TrillerTV",
-      "enjeu_principal": "Choc explosif en poids moyens (-74,8 kg) pour s'imposer dans la division.",
-      "presentation": "Le BKFC débarque à Hershey en Pennsylvanie pour une soirée explosive de combats à mains nues, avec Dustin Pague qui affronte Mike Richman en tête d'affiche.",
+      "enjeu_principal": "Choc explosif en poids moyens (-74,8 kg / 165 lbs) entre Dustin Pague et Mike Richman.",
+      "presentation": "Le BKFC s'installe à Hershey pour une soirée de combats à mains nues spectaculaires, avec en tête d'affiche un duel très attendu chez les poids moyens.",
       "combats": [
         {
           "statut": "Main Event",
@@ -739,10 +792,10 @@
           "taille_a": "1m75",
           "combattant_b": "Mike Richman",
           "palmares_b": "8-4-0",
-          "taille_b": "1m68",
+          "taille_b": "1m75",
           "categorie_kg": "Poids moyens (-74,8 kg)",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Combat au sommet entre deux frappeurs redoutables cherchant à dompter la catégorie des poids moyens."
+          "enjeu_et_analyse": "Combat au sommet de la division des poids moyens pour s'imposer comme un aspirant sérieux au titre."
         },
         {
           "statut": "Co-Main Event",
@@ -754,10 +807,10 @@
           "taille_b": "1m85",
           "categorie_kg": "Poids lourds",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Affrontement de poids lourds très attendu."
+          "enjeu_et_analyse": "Affrontement explosif chez les poids lourds."
         },
         {
-          "statut": "Featured Fight",
+          "statut": "Main Card",
           "combattant_a": "Matt Semelsberger",
           "palmares_a": "0-0-0",
           "taille_a": "1m80",
@@ -766,10 +819,10 @@
           "taille_b": "1m80",
           "categorie_kg": "Poids moyens (-74,8 kg)",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Gros test en perspective."
+          "enjeu_et_analyse": "Test en poids moyens."
         },
         {
-          "statut": "Undercard",
+          "statut": "Main Card",
           "combattant_a": "Benjamin Moser",
           "palmares_a": "0-0-0",
           "taille_a": "1m68",
@@ -778,10 +831,10 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids coqs",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Duel chez les coqs."
+          "enjeu_et_analyse": "Duel en poids coqs."
         },
         {
-          "statut": "Undercard",
+          "statut": "Main Card",
           "combattant_a": "Pat Carroll",
           "palmares_a": "2-0-0",
           "taille_a": "1m83",
@@ -790,10 +843,10 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids lourds",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Explosion de puissance."
+          "enjeu_et_analyse": "Bagarre chez les poids lourds."
         },
         {
-          "statut": "Undercard",
+          "statut": "Main Card",
           "combattant_a": "Blaine Shutt",
           "palmares_a": "0-0-0",
           "taille_a": "N/C",
@@ -802,10 +855,10 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids coqs",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Combat d'invaincus."
+          "enjeu_et_analyse": "Duel de coqs."
         },
         {
-          "statut": "Undercard",
+          "statut": "Main Card",
           "combattant_a": "Jay Haas",
           "palmares_a": "0-1-0",
           "taille_a": "1m70",
@@ -814,10 +867,10 @@
           "taille_b": "1m75",
           "categorie_kg": "Poids plumes",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Guerre en poids plumes."
+          "enjeu_et_analyse": "Combat en poids plumes."
         },
         {
-          "statut": "Undercard",
+          "statut": "Main Card",
           "combattant_a": "Elijah Harris",
           "palmares_a": "2-3-0",
           "taille_a": "1m78",
@@ -826,19 +879,19 @@
           "taille_b": "1m78",
           "categorie_kg": "Poids plumes",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Affrontement intense."
+          "enjeu_et_analyse": "Affrontement en poids plumes."
         },
         {
-          "statut": "Undercard",
+          "statut": "Main Card",
           "combattant_a": "Lex Ludlow",
           "palmares_a": "4-1-0",
           "taille_a": "1m75",
           "combattant_b": "Mike Liberto",
           "palmares_b": "1-0-0",
           "taille_b": "1m75",
-          "categorie_kg": "Poids mi-lourds",
+          "categorie_kg": "Poids lourds-légers",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Choc de cogneurs."
+          "enjeu_et_analyse": "Match en lourds-légers."
         },
         {
           "statut": "Undercard",
@@ -850,7 +903,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids légers",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Test crucial."
+          "enjeu_et_analyse": "Prelim lightweight."
         },
         {
           "statut": "Undercard",
@@ -862,7 +915,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids plumes",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Recherche de rachat."
+          "enjeu_et_analyse": "Prelim featherweight."
         },
         {
           "statut": "Undercard",
@@ -874,7 +927,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids lourds",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Affrontement de titans."
+          "enjeu_et_analyse": "Prelim heavyweight."
         }
       ]
     }
