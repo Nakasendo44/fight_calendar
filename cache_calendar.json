@@ -1,7 +1,7 @@
 {
   "boxe-monde": [
     {
-      "nom_gala": "Diaz vs. Chaves",
+      "nom_gala": "Christopher Diaz vs. Alan Chaves",
       "promoteur": "Matchroom Boxing",
       "date_iso": "2026-12-10",
       "date_paris": "Nuit du Jeudi 10/12 au Vendredi 11/12/2026",
@@ -9,11 +9,11 @@
       "url_officielle": "https://www.matchroomboxing.com/events/diaz-vs-chaves/",
       "poster_url": "logos/matchroom.png",
       "heure_debut_paris": "01h00",
-      "heure_ringwalk_paris": "vers 04h00 (estimation)",
+      "heure_ringwalk_paris": "vers 04h00",
       "diffuseur_origine": "DAZN",
-      "diffuseur_france": "DAZN France",
-      "enjeu_principal": "Choc explosif des poids légers entre l'expérimenté portoricain Christopher Diaz et l'invaincu espoir argentin Alan Chaves.",
-      "presentation": "Matchroom Boxing pose ses valises au Caribe Royale d'Orlando pour une soirée de la série Project Series avec un affrontement de premier plan en tête d'affiche.",
+      "diffuseur_france": "DAZN",
+      "enjeu_principal": "Combat poids légers entre deux boxeurs expérimentés.",
+      "presentation": "Christopher Diaz affronte Alan Chaves dans un duel de poids légers à Orlando. Ce gala met en avant des talents en pleine ascension dans le cadre de la série Project Series.",
       "combats": [
         {
           "statut": "Main Event",
@@ -25,7 +25,7 @@
           "taille_b": "1m73",
           "categorie_kg": "Poids légers (-61,2 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat phare entre un ex-challenger mondial aguerri et un puncheur argentin redoutable."
+          "enjeu_et_analyse": "Un duel crucial pour la hiérarchie des poids légers."
         },
         {
           "statut": "Undercard",
@@ -35,9 +35,9 @@
           "combattant_b": "Alex Vallecillo",
           "palmares_b": "16-1-0, 13 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Poids coqs (-53,5 kg)",
+          "categorie_kg": "Poids super-coqs (-55,3 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Duel d'espoirs."
+          "enjeu_et_analyse": "Duel de prospects prometteurs."
         },
         {
           "statut": "Undercard",
@@ -47,9 +47,9 @@
           "combattant_b": "Jeremy Adorno",
           "palmares_b": "11-1-0, 9 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Poids super-coqs (-55,3 kg)",
+          "categorie_kg": "Poids plumes (-57,2 kg)",
           "rounds": "6 rounds",
-          "enjeu_et_analyse": "Match de placement."
+          "enjeu_et_analyse": "Combat de développement."
         },
         {
           "statut": "Undercard",
@@ -61,7 +61,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids moyens (-72,6 kg)",
           "rounds": "6 rounds",
-          "enjeu_et_analyse": "Affrontement d'invaincus."
+          "enjeu_et_analyse": "Choc d'invaincus."
         },
         {
           "statut": "Undercard",
@@ -69,11 +69,11 @@
           "palmares_a": "1-0-0, 1 KO",
           "taille_a": "N/C",
           "combattant_b": "Martel Washpun",
-          "palmares_b": "4-1-0, 1 KO",
+          "palmares_b": "4-0-0, 1 KO",
           "taille_b": "N/C",
           "categorie_kg": "Poids légers (-61,2 kg)",
           "rounds": "4 rounds",
-          "enjeu_et_analyse": "Combat de développement."
+          "enjeu_et_analyse": "Duel de jeunes espoirs."
         },
         {
           "statut": "Undercard",
@@ -85,7 +85,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids super-légers (-63,5 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Test important."
+          "enjeu_et_analyse": "Combat de classement."
         },
         {
           "statut": "Undercard",
@@ -95,9 +95,9 @@
           "combattant_b": "Malik Lewis",
           "palmares_b": "8-3-0, 5 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Poids plumes (-57,2 kg)",
+          "categorie_kg": "Poids super-plumes (-59 kg)",
           "rounds": "6 rounds",
-          "enjeu_et_analyse": "Test de progression."
+          "enjeu_et_analyse": "Test pour Solis."
         },
         {
           "statut": "Undercard",
@@ -109,7 +109,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids welters (-66,7 kg)",
           "rounds": "6 rounds",
-          "enjeu_et_analyse": "Choc de cogneurs."
+          "enjeu_et_analyse": "Duel de puissance."
         },
         {
           "statut": "Undercard",
@@ -119,9 +119,9 @@
           "combattant_b": "Jesus Arturo Ibarra",
           "palmares_b": "13-4-1, 9 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Poids super-légers (-63,5 kg)",
+          "categorie_kg": "Poids super-welters (-69,9 kg)",
           "rounds": "6 rounds",
-          "enjeu_et_analyse": "Jeune espoir en vitrine."
+          "enjeu_et_analyse": "Combat d'ouverture."
         },
         {
           "statut": "Undercard",
@@ -138,19 +138,19 @@
       ]
     },
     {
-      "nom_gala": "Fury vs. Joshua",
-      "promoteur": "Matchroom Boxing",
+      "nom_gala": "Tyson Fury vs. Anthony Joshua",
+      "promoteur": "Zuffa Boxing",
       "date_iso": "2026-12-11",
       "date_paris": "Vendredi 11/12/2026",
       "lieu": "Principality Stadium, Cardiff, UK",
       "url_officielle": "https://www.matchroomboxing.com/events/fury-vs-joshua/",
-      "poster_url": "logos/matchroom.png",
-      "heure_debut_paris": "18h00",
-      "heure_ringwalk_paris": "vers 23h00",
-      "diffuseur_origine": "DAZN / Box Office",
-      "diffuseur_france": "DAZN France",
-      "enjeu_principal": "Le combat de légende tant attendu chez les poids lourds entre les superstars britanniques Tyson Fury et Anthony Joshua.",
-      "presentation": "Un événement historique de dimension mondiale se déroulant à Cardiff, réunissant la crème de la catégorie reine et une sous-carte XXL.",
+      "poster_url": "logos/zuffa%20boxing.webp",
+      "heure_debut_paris": "19h00",
+      "heure_ringwalk_paris": "vers 23h30",
+      "diffuseur_origine": "Netflix",
+      "diffuseur_france": "Netflix",
+      "enjeu_principal": "Le plus grand combat de l'histoire des poids lourds britanniques.",
+      "presentation": "Tyson Fury et Anthony Joshua s'affrontent enfin dans un duel historique au Principality Stadium. Cet événement majeur clôture une année intense pour la boxe poids lourds.",
       "combats": [
         {
           "statut": "Main Event",
@@ -162,7 +162,7 @@
           "taille_b": "1m98",
           "categorie_kg": "Poids lourds (+90,7 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "Le duel suprême entre rivaux britanniques pour l'immortalité de la boxe."
+          "enjeu_et_analyse": "Le choc ultime pour la suprématie des poids lourds."
         },
         {
           "statut": "Co-Main Event",
@@ -171,25 +171,25 @@
           "taille_a": "2m01",
           "combattant_b": "Martin Bakole",
           "palmares_b": "21-2-1, 16 KOs",
-          "taille_b": "1m93",
+          "taille_b": "1m98",
           "categorie_kg": "Poids lourds (+90,7 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Choc de titans entre la puissance nucléaire de Wilder et la science du ring de Bakole."
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Wilder cherche à rebondir face au dangereux Bakole."
         },
         {
-          "statut": "Main Card",
+          "statut": "Undercard",
           "combattant_a": "Joe Cordina",
           "palmares_a": "18-1-0, 9 KOs",
-          "taille_a": "1m75",
+          "taille_a": "1m74",
           "combattant_b": "Mauricio Lara",
           "palmares_b": "31-3-2, 24 KOs",
           "taille_b": "1m70",
-          "categorie_kg": "Poids super-plumes (-59 kg)",
+          "categorie_kg": "Poids légers (-61,2 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat explosif."
+          "enjeu_et_analyse": "Choc explosif entre deux guerriers."
         },
         {
-          "statut": "Main Card",
+          "statut": "Undercard",
           "combattant_a": "Moses Jolly",
           "palmares_a": "12-0-1, 8 KOs",
           "taille_a": "N/C",
@@ -198,31 +198,43 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids lourds (+90,7 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Affrontement de lourds."
+          "enjeu_et_analyse": "Duel de poids lourds."
         },
         {
-          "statut": "Prelims",
+          "statut": "Undercard",
           "combattant_a": "Hayato Tsutsumi",
           "palmares_a": "9-0-0, 6 KOs",
           "taille_a": "N/C",
           "combattant_b": "Victor Pasillas",
           "palmares_b": "19-1-0, 11 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Poids plumes (-57,2 kg)",
+          "categorie_kg": "Poids super-plumes (-59 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Test international."
+          "enjeu_et_analyse": "Duel technique international."
         },
         {
-          "statut": "Prelims",
-          "combattant_a": "Lerrone Richards",
-          "palmares_a": "19-2-0, 4 KOs",
+          "statut": "Undercard",
+          "combattant_a": "Constantino Nanga",
+          "palmares_a": "15-0-0, 11 KOs",
           "taille_a": "N/C",
-          "combattant_b": "Constantino Nanga",
-          "palmares_b": "15-0-0, 11 KOs",
+          "combattant_b": "Lerrone Richards",
+          "palmares_b": "19-2-0, 4 KOs",
           "taille_b": "1m80",
           "categorie_kg": "Poids super-moyens (-76,2 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Duel technique."
+          "rounds": "8 rounds",
+          "enjeu_et_analyse": "Combat de haut niveau."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Roman Fury",
+          "palmares_a": "6-0-0, 3 KOs",
+          "taille_a": "N/C",
+          "combattant_b": "Adam Kolarik",
+          "palmares_b": "10-12-0, 7 KOs",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids lourds (+90,7 kg)",
+          "rounds": "6 rounds",
+          "enjeu_et_analyse": "Roman Fury en action."
         },
         {
           "statut": "Prelims",
@@ -261,18 +273,6 @@
           "enjeu_et_analyse": "Jeune espoir."
         },
         {
-          "statut": "Prelims",
-          "combattant_a": "Roman Fury",
-          "palmares_a": "6-0-0, 3 KOs",
-          "taille_a": "N/C",
-          "combattant_b": "Adam Kolarik",
-          "palmares_b": "10-12-0, 7 KOs",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids lourds (+90,7 kg)",
-          "rounds": "6 rounds",
-          "enjeu_et_analyse": "Le clan Fury en action."
-        },
-        {
           "statut": "Undercard",
           "combattant_a": "Da'Mazion Vanhouter",
           "palmares_a": "0-0-0, 0 KO",
@@ -299,36 +299,7 @@
       ]
     },
     {
-      "nom_gala": "Bivol vs. Smith",
-      "promoteur": "Matchroom Boxing",
-      "date_iso": "2026-12-12",
-      "date_paris": "Samedi 12/12/2026",
-      "lieu": "UMMC Arena, Yekaterinburg, Russia",
-      "url_officielle": "https://www.matchroomboxing.com/events/bivol-vs-smith/",
-      "poster_url": "logos/matchroom.png",
-      "heure_debut_paris": "15h00",
-      "heure_ringwalk_paris": "vers 19h30",
-      "diffuseur_origine": "DAZN",
-      "diffuseur_france": "DAZN France",
-      "enjeu_principal": "Championnat du Monde Unifié des poids mi-lourds (-79,4 kg).",
-      "presentation": "Le maître tacticien russe Dmitry Bivol remet ses couronnes mondiales en jeu à domicile face au redoutable cogneur britannique Callum Smith.",
-      "combats": [
-        {
-          "statut": "Main Event",
-          "combattant_a": "Dmitry Bivol",
-          "palmares_a": "25-1-0, 12 KOs",
-          "taille_a": "1m83",
-          "combattant_b": "Callum Smith",
-          "palmares_b": "31-2-0, 22 KOs",
-          "taille_b": "1m91",
-          "categorie_kg": "Poids mi-lourds (-79,4 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Dmitry Bivol défend ses ceintures mondiales face à la puissance de frappe de Callum Smith."
-        }
-      ]
-    },
-    {
-      "nom_gala": "Monte Carlo Showdown VII",
+      "nom_gala": "Michel Soro vs. George Liddard",
       "promoteur": "Matchroom Boxing",
       "date_iso": "2026-12-12",
       "date_paris": "Samedi 12/12/2026",
@@ -338,24 +309,24 @@
       "heure_debut_paris": "19h00",
       "heure_ringwalk_paris": "vers 22h30",
       "diffuseur_origine": "DAZN",
-      "diffuseur_france": "DAZN France",
-      "enjeu_principal": "Gala glamour de fin d'année sur la Côte d'Azur avec Michel Soro face à l'invaincu George Liddard.",
-      "presentation": "La prestigieuse Salle des Étoiles accueille le traditionnel rendez-vous de Monte-Carlo orchestré par Matchroom avec une carte relevée.",
+      "diffuseur_france": "DAZN",
+      "enjeu_principal": "Le retour de Michel Soro sur la scène internationale.",
+      "presentation": "Le Monte Carlo Showdown VII propose une soirée de gala prestigieuse avec Michel Soro en tête d'affiche contre le jeune espoir George Liddard.",
       "combats": [
         {
           "statut": "Main Event",
           "combattant_a": "Michel Soro",
           "palmares_a": "39-4-2, 28 KOs",
-          "taille_a": "1m78",
+          "taille_a": "1m75",
           "combattant_b": "George Liddard",
           "palmares_b": "15-0-0, 9 KOs",
           "taille_b": "1m80",
-          "categorie_kg": "Poids moyens (-72,6 kg)",
+          "categorie_kg": "Poids super-welters (-69,9 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Le vétéran français Michel Soro teste le jeune prodige invaincu George Liddard."
+          "enjeu_et_analyse": "Soro face à la jeunesse de Liddard."
         },
         {
-          "statut": "Co-Main Event",
+          "statut": "Undercard",
           "combattant_a": "Josh Padley",
           "palmares_a": "19-1-0, 6 KOs",
           "taille_a": "N/C",
@@ -363,11 +334,11 @@
           "palmares_b": "26-1-0, 17 KOs",
           "taille_b": "N/C",
           "categorie_kg": "Poids légers (-61,2 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat explosif pour les places européennes."
+          "rounds": "8 rounds",
+          "enjeu_et_analyse": "Duel de techniciens."
         },
         {
-          "statut": "Main Card",
+          "statut": "Undercard",
           "combattant_a": "Ishmael Davis",
           "palmares_a": "15-4-0, 6 KOs",
           "taille_a": "N/C",
@@ -376,10 +347,10 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids super-welters (-69,9 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Choc domestique."
+          "enjeu_et_analyse": "Choc de prospects."
         },
         {
-          "statut": "Main Card",
+          "statut": "Undercard",
           "combattant_a": "Brandon Mosqueda",
           "palmares_a": "14-0-0, 10 KOs",
           "taille_a": "N/C",
@@ -388,7 +359,7 @@
           "taille_b": "1m75",
           "categorie_kg": "Poids plumes (-57,2 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Test international."
+          "enjeu_et_analyse": "Retour de Xu Can."
         },
         {
           "statut": "Main Card",
@@ -403,39 +374,38 @@
           "enjeu_et_analyse": "Démonstration de force."
         }
       ]
-    }
-  ],
-  "boxe-japon": [
+    },
     {
-      "nom_gala": "Phoenix Battle : Nakagawa vs. Imagawa",
-      "promoteur": "Ohashi Promotions",
-      "date_iso": "2026-12-08",
-      "date_paris": "Mardi 08/12/2026",
-      "lieu": "Korakuen Hall, Tokyo, Japon",
-      "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/ohashi.png",
-      "heure_debut_paris": "11h00",
-      "heure_ringwalk_paris": "vers 13h30",
-      "diffuseur_origine": "Lemino",
-      "diffuseur_france": "Aucun",
-      "enjeu_principal": "Combat de挑戦者決定戦 en 8 rounds en catégorie poids légers",
-      "presentation": "Réunion majeure au Korakuen Hall de Tokyo organisée par l'Ohashi Promotions avec un combat de classement très attendu.",
+      "nom_gala": "Dmitry Bivol vs. Callum Smith",
+      "promoteur": "Matchroom Boxing",
+      "date_iso": "2026-12-12",
+      "date_paris": "Samedi 12/12/2026",
+      "lieu": "UMMC Arena, Yekaterinburg, Russia",
+      "url_officielle": "https://www.matchroomboxing.com/events/bivol-vs-smith/",
+      "poster_url": "logos/matchroom.png",
+      "heure_debut_paris": "18h00",
+      "heure_ringwalk_paris": "vers 21h00",
+      "diffuseur_origine": "DAZN",
+      "diffuseur_france": "DAZN",
+      "enjeu_principal": "Championnat du monde unifié des poids mi-lourds.",
+      "presentation": "Dmitry Bivol défend ses titres mondiaux contre Callum Smith dans un choc tactique au sommet de la catégorie des mi-lourds.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Kenta Nakagawa",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Miku Imagawa",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids légers (-61,2 kg)",
-          "rounds": "8 rounds",
-          "enjeu_et_analyse": "Combat éliminatoire officiel pour la place de challenger au titre japonais des poids légers."
+          "combattant_a": "Dmitry Bivol",
+          "palmares_a": "25-1-0, 12 KOs",
+          "taille_a": "1m83",
+          "combattant_b": "Callum Smith",
+          "palmares_b": "31-2-0, 22 KOs",
+          "taille_b": "1m91",
+          "categorie_kg": "Poids mi-lourds (-79,4 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Bivol met ses ceintures en jeu face à la puissance de Smith."
         }
       ]
     }
   ],
+  "boxe-japon": [],
   "ufc": [
     {
       "nom_gala": "UFC 335: Oliveira vs. Lopes",
@@ -446,11 +416,11 @@
       "url_officielle": "https://www.ufc.com/events",
       "poster_url": "logos/ufc.png",
       "heure_debut_paris": "23h00",
-      "heure_ringwalk_paris": "vers 05h00 (estimation)",
+      "heure_ringwalk_paris": "env. +3h après le début",
       "diffuseur_origine": "ESPN+ / UFC Fight Pass",
       "diffuseur_france": "RMC Sport / UFC Fight Pass",
-      "enjeu_principal": "Charles Oliveira vs. Diego Lopes",
-      "presentation": "L'UFC 335 clôture l'année 2026 avec un affrontement majeur entre Charles Oliveira et Diego Lopes. La carte propose également un choc explosif chez les poids lourds entre Sergei Pavlovich et Alex Pereira.",
+      "enjeu_principal": "Charles Oliveira vs. Diego Lopes en tête d'affiche",
+      "presentation": "Événement officiel UFC 335 programmé à la T-Mobile Arena de Las Vegas avec une carte complète de 13 combats.",
       "combats": [
         {
           "statut": "Main Event",
@@ -460,9 +430,9 @@
           "combattant_b": "Diego Lopes",
           "palmares_b": "28-8-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids légers (-70,3 kg)",
+          "categorie_kg": "Catégorie officielle",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Un duel de haut niveau entre deux spécialistes du sol cherchant à s'imposer dans la hiérarchie des poids légers."
+          "enjeu_et_analyse": "Choc explosif en haut de l'affiche entre deux combattants spectaculaires."
         },
         {
           "statut": "Co-Main Event",
@@ -472,9 +442,9 @@
           "combattant_b": "Alex Pereira",
           "palmares_b": "13-4-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids lourds (-120,2 kg)",
+          "categorie_kg": "Catégorie officielle",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Choc des titans entre la puissance de frappe de Pavlovich et la précision technique d'Alex Pereira."
+          "enjeu_et_analyse": "Affrontement de puissance au sommet chez les lourds entre Pavlovich et Pereira."
         },
         {
           "statut": "Main Card",
@@ -484,9 +454,9 @@
           "combattant_b": "Charles Johnson",
           "palmares_b": "20-9-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids mouches (-56,7 kg)",
+          "categorie_kg": "Catégorie officielle",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Duel de vitesse chez les poids mouches."
+          "enjeu_et_analyse": "Combat intense."
         },
         {
           "statut": "Main Card",
@@ -496,9 +466,9 @@
           "combattant_b": "Jared Gordon",
           "palmares_b": "21-10-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids légers (-70,3 kg)",
+          "categorie_kg": "Catégorie officielle",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Affrontement tactique entre deux vétérans expérimentés."
+          "enjeu_et_analyse": "Duel tactique."
         },
         {
           "statut": "Main Card",
@@ -508,9 +478,9 @@
           "combattant_b": "Damian Pinas",
           "palmares_b": "11-1-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids plumes (-65,8 kg)",
+          "categorie_kg": "Catégorie officielle",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Combat de prospects chez les poids plumes."
+          "enjeu_et_analyse": "Opposition de jeunes talents."
         },
         {
           "statut": "Main Card",
@@ -520,9 +490,9 @@
           "combattant_b": "Ethyn Ewing",
           "palmares_b": "10-2-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids coqs (-61,2 kg)",
+          "categorie_kg": "Catégorie officielle",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Duel technique chez les poids coqs."
+          "enjeu_et_analyse": "Vitesse et précision."
         },
         {
           "statut": "Prelims",
@@ -532,9 +502,9 @@
           "combattant_b": "Chase Hooper",
           "palmares_b": "17-5-1",
           "taille_b": "N/C",
-          "categorie_kg": "Poids légers (-70,3 kg)",
+          "categorie_kg": "Catégorie officielle",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Combat de grappling chez les poids légers."
+          "enjeu_et_analyse": "Grappling engagé."
         },
         {
           "statut": "Prelims",
@@ -544,9 +514,9 @@
           "combattant_b": "Cody Haddon",
           "palmares_b": "9-1-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids coqs (-61,2 kg)",
+          "categorie_kg": "Catégorie officielle",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Duel de striking chez les poids coqs."
+          "enjeu_et_analyse": "Combat de strikers."
         },
         {
           "statut": "Prelims",
@@ -556,9 +526,9 @@
           "combattant_b": "Quentin Pasley",
           "palmares_b": "4-0-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids lourds (-120,2 kg)",
+          "categorie_kg": "Catégorie officielle",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Combat de poids lourds explosif."
+          "enjeu_et_analyse": "KO power."
         },
         {
           "statut": "Prelims",
@@ -568,9 +538,9 @@
           "combattant_b": "Michelle Montague",
           "palmares_b": "8-0-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids coqs féminins (-61,2 kg)",
+          "categorie_kg": "Catégorie officielle",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Duel féminin chez les poids coqs."
+          "enjeu_et_analyse": "Duel féminin."
         },
         {
           "statut": "Prelims",
@@ -580,9 +550,9 @@
           "combattant_b": "Malcolm Wellmaker",
           "palmares_b": "10-3-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids coqs (-61,2 kg)",
+          "categorie_kg": "Catégorie officielle",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Combat de poids coqs."
+          "enjeu_et_analyse": "Affrontement intense."
         },
         {
           "statut": "Prelims",
@@ -592,9 +562,9 @@
           "combattant_b": "Shanelle Dyer",
           "palmares_b": "8-1-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids pailles féminins (-52,2 kg)",
+          "categorie_kg": "Catégorie officielle",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Duel chez les poids pailles."
+          "enjeu_et_analyse": "Expérience vs jeunesse."
         },
         {
           "statut": "Prelims",
@@ -604,9 +574,9 @@
           "combattant_b": "Nilson Rojas",
           "palmares_b": "9-1-0",
           "taille_b": "N/C",
-          "categorie_kg": "Poids plumes (-65,8 kg)",
+          "categorie_kg": "Catégorie officielle",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Combat d'ouverture chez les poids plumes."
+          "enjeu_et_analyse": "Ouverture des prelims."
         }
       ]
     }
@@ -618,15 +588,15 @@
       "promoteur": "BKFC",
       "date_iso": "2026-12-11",
       "date_paris": "Nuit du Vendredi 11/12 au Samedi 12/12/2026",
-      "lieu": "Hard Rock Live, Hollywood, FL, États-Unis",
+      "lieu": "Hard Rock Live, Hollywood, FL, USA",
       "url_officielle": "https://www.bkfc.com/events/bkfc-hollywood-3",
       "poster_url": "logos/bkfc.png",
       "heure_debut_paris": "01h00",
       "heure_ringwalk_paris": "vers 04h00 (estimation)",
       "diffuseur_origine": "BKFC App / TrillerTV",
-      "diffuseur_france": "BKFC App / TrillerTV",
-      "enjeu_principal": "Choc explosive en poids mi-moyens (-75 kg) pour clore l'année 2026 du BKFC.",
-      "presentation": "Le BKFC termine son année 2026 en beauté avec un événement majeur en Floride opposant l'invaincu Bryce Henry à l'expérimenté Clay Collard.",
+      "diffuseur_france": "BKFC App / TrillerTV / DAZN",
+      "enjeu_principal": "Choc explosif chez les poids welters pour clôturer l'année 2026 du BKFC.",
+      "presentation": "Le BKFC s'installe au Hard Rock Live de Hollywood en Floride pour son tout dernier événement de l'année 2026. En tête d'affiche, l'invaincu Bryce Henry affronte le redoutable Clay Collard dans un duel très attendu en welters.",
       "combats": [
         {
           "statut": "Main Event",
@@ -636,9 +606,9 @@
           "combattant_b": "Clay Collard",
           "palmares_b": "1-0-0",
           "taille_b": "1m80",
-          "categorie_kg": "Mi-moyens (-75 kg)",
+          "categorie_kg": "Poids welters (-74,8 kg)",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "L'invaincu Bryce Henry cherche une nouvelle victoire expéditive face au combattant aguerri Clay Collard."
+          "enjeu_et_analyse": "L'invaincu Bryce Henry cherche à signer une nouvelle victoire par K.O. face au combattant d'expérience Clay Collard."
         },
         {
           "statut": "Co-Main Event",
@@ -648,21 +618,21 @@
           "combattant_b": "Joe Elmore",
           "palmares_b": "2-0-5",
           "taille_b": "1m75",
-          "categorie_kg": "Mi-moyens (-75 kg)",
+          "categorie_kg": "Poids welters (-74,8 kg)",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Duel explosif entre Slaveski et Elmore dans la division des mi-moyens."
+          "enjeu_et_analyse": "Affrontement explosif en welters entre Slaveski et Elmore."
         },
         {
-          "statut": "Main Card",
+          "statut": "Featured Fight",
           "combattant_a": "Jessica Eye",
           "palmares_a": "0-0-0",
           "taille_a": "1m68",
           "combattant_b": "Sofia Landi",
-          "palmares_b": "0-0-1",
+          "palmares_b": "0-1-0",
           "taille_b": "1m65",
-          "categorie_kg": "Mouches (-56,7 kg)",
+          "categorie_kg": "Poids mouches femmes (-56,7 kg)",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Combat féminin en poids mouches."
+          "enjeu_et_analyse": "Combat de classement chez les mouches."
         },
         {
           "statut": "Main Card",
@@ -672,9 +642,9 @@
           "combattant_b": "Zeb Vincent",
           "palmares_b": "3-0-5",
           "taille_b": "1m85",
-          "categorie_kg": "Moyens (-84 kg)",
+          "categorie_kg": "Poids moyens (-83,9 kg)",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Affrontement chez les moyens."
+          "enjeu_et_analyse": "Choc en poids moyens."
         },
         {
           "statut": "Main Card",
@@ -684,9 +654,9 @@
           "combattant_b": "Alex Davis",
           "palmares_b": "1-0-3",
           "taille_b": "1m85",
-          "categorie_kg": "Lourds",
+          "categorie_kg": "Poids lourds (+93 kg)",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Combat de titans en poids lourds."
+          "enjeu_et_analyse": "Duel chez les lourds."
         },
         {
           "statut": "Main Card",
@@ -696,9 +666,9 @@
           "combattant_b": "Israel Rodriguez",
           "palmares_b": "0-0-1",
           "taille_b": "1m78",
-          "categorie_kg": "Mi-moyens (-75 kg)",
+          "categorie_kg": "Poids welters (-74,8 kg)",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Duel intense en mi-moyens."
+          "enjeu_et_analyse": "Explosion de coups en welters."
         },
         {
           "statut": "Main Card",
@@ -708,9 +678,9 @@
           "combattant_b": "Elvin Brito",
           "palmares_b": "7-0-8",
           "taille_b": "1m60",
-          "categorie_kg": "Légers (-70 kg)",
+          "categorie_kg": "Poids légers (-70,3 kg)",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Choc de vétérans chez les légers."
+          "enjeu_et_analyse": "Duel d'anciens."
         },
         {
           "statut": "Main Card",
@@ -720,9 +690,9 @@
           "combattant_b": "Justin Walters",
           "palmares_b": "1-0-3",
           "taille_b": "1m78",
-          "categorie_kg": "Moyens (-84 kg)",
+          "categorie_kg": "Poids moyens (-83,9 kg)",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Affrontement en poids moyens."
+          "enjeu_et_analyse": "affrontement en moyens."
         },
         {
           "statut": "Undercard",
@@ -732,7 +702,7 @@
           "combattant_b": "Angelo Colon",
           "palmares_b": "0-0-2",
           "taille_b": "1m78",
-          "categorie_kg": "Plumes (-65,8 kg)",
+          "categorie_kg": "Poids plumes (-65,8 kg)",
           "rounds": "5 rounds",
           "enjeu_et_analyse": "Combat d'ouverture."
         },
@@ -744,9 +714,9 @@
           "combattant_b": "Alex Castro",
           "palmares_b": "0-0-3",
           "taille_b": "1m65",
-          "categorie_kg": "Plumes (-65,8 kg)",
+          "categorie_kg": "Poids plumes (-65,8 kg)",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Duel international en plumes."
+          "enjeu_et_analyse": "Duel international."
         },
         {
           "statut": "Undercard",
@@ -756,9 +726,9 @@
           "combattant_b": "Jason Dinunzio",
           "palmares_b": "0-0-2",
           "taille_b": "1m75",
-          "categorie_kg": "Mi-moyens (-75 kg)",
+          "categorie_kg": "Poids welters (-74,8 kg)",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Dernier combat de l'undercard."
+          "enjeu_et_analyse": "Combat de placement."
         },
         {
           "statut": "Main Card",
@@ -775,5 +745,35 @@
       ]
     }
   ],
-  "glory": []
+  "glory": [
+    {
+      "nom_gala": "GLORY Collision 10: Mory Kromah vs. Antonio Plazibat",
+      "promoteur": "Glory",
+      "date_iso": "2026-12-12",
+      "date_paris": "Samedi 12/12/2026",
+      "lieu": "GelreDome, Arnhem, Pays-Bas",
+      "url_officielle": "https://glorykickboxing.com/events",
+      "poster_url": "logos/glory.webp",
+      "heure_debut_paris": "18h00",
+      "heure_ringwalk_paris": "vers 22h30",
+      "diffuseur_origine": "DAZN",
+      "diffuseur_france": "DAZN France",
+      "enjeu_principal": "Choc explosif chez les poids lourds pour la suprématie du Glory.",
+      "presentation": "Le Glory Kickboxing revient avec un événement historique majeur en fin d'année 2026 mettant en vedette les meilleurs combattants de la planète.",
+      "combats": [
+        {
+          "statut": "Main Event",
+          "combattant_a": "Mory Kromah",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Antonio Plazibat",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids lourds (+95 kg)",
+          "rounds": "5 rounds",
+          "enjeu_et_analyse": "Affrontement très attendu chez les poids lourds entre la puissance de frappe de Kromah et l'expérience de Plazibat."
+        }
+      ]
+    }
+  ]
 }
