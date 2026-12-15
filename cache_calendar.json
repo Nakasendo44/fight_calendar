@@ -1,71 +1,6 @@
 {
   "boxe-monde": [
     {
-      "nom_gala": "Lara vs. Tszyu",
-      "promoteur": "The Ring / Riyadh Season",
-      "date_iso": "2026-12-13",
-      "date_paris": "Nuit du Dimanche 13/12 au Lundi 14/12/2026",
-      "lieu": "Cbus Super Stadium, Gold Coast, Australie",
-      "url_officielle": "https://box.live/fights/lara-vs-tszyu/",
-      "poster_url": "logos/thering.png",
-      "heure_debut_paris": "02h00",
-      "heure_ringwalk_paris": "vers 06h00",
-      "diffuseur_origine": "DAZN",
-      "diffuseur_france": "DAZN France",
-      "enjeu_principal": "Titre mondial des poids moyens",
-      "presentation": "Le champion cubain Erislandy Lara effectue un déplacement périlleux en Australie pour affronter l'ex-champion du monde Tim Tszyu au Cbus Super Stadium.",
-      "combats": [
-        {
-          "statut": "Main Event",
-          "combattant_a": "Erislandy Lara",
-          "palmares_a": "32-3-3, 19 KOs",
-          "taille_a": "1m75",
-          "combattant_b": "Tim Tszyu",
-          "palmares_b": "28-3-0, 18 KOs",
-          "taille_b": "1m74",
-          "categorie_kg": "Poids moyens (-72,6 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Choc majeur chez les moyens entre la science de la boxe de Lara et l'agressivité de Tszyu."
-        },
-        {
-          "statut": "Co-Main Event",
-          "combattant_a": "Jermell Charlo",
-          "palmares_a": "35-2-1, 19 KOs",
-          "taille_a": "1m80",
-          "combattant_b": "Brock Jarvis",
-          "palmares_b": "23-2-0, 21 KOs",
-          "taille_b": "1m75",
-          "categorie_kg": "Poids moyens (-72,6 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Grand retour de l'Américain Jermell Charlo face au puncheur local Brock Jarvis."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Liam Wilson",
-          "palmares_a": "18-3-0",
-          "taille_a": "1m76",
-          "combattant_b": "Elnur Samedov",
-          "palmares_b": "22-1-0",
-          "taille_b": "1m65",
-          "categorie_kg": "Poids super-plumes (-59 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Combat pour le championnat WBA des super-plumes."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Callum Peters",
-          "palmares_a": "10-0-0, N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Winston Hill",
-          "palmares_b": "8-1-0, N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids moyens (-72,6 kg)",
-          "rounds": "8 rounds",
-          "enjeu_et_analyse": "Affrontement d'espoirs locaux."
-        }
-      ]
-    },
-    {
       "nom_gala": "Devin Haney vs. Liam Paro",
       "promoteur": "DAZN Boxing",
       "date_iso": "2026-12-19",
@@ -299,113 +234,7 @@
   ],
   "boxe-japon": [
     {
-      "nom_gala": "Phoenix Battle: Hiromoto vs. Suzui",
-      "promoteur": "Ohashi Promotions",
-      "date_iso": "2026-12-13",
-      "date_paris": "Dimanche 13/12/2026",
-      "lieu": "Tokyo, Japon",
-      "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/ohashi.png",
-      "heure_debut_paris": "09h00",
-      "heure_ringwalk_paris": "vers 12h00",
-      "diffuseur_origine": "Lemino",
-      "diffuseur_france": "N/C",
-      "enjeu_principal": "WBC World Youth Minimumweight Title",
-      "presentation": "Gala de boxe professionnelle au Japon avec plusieurs championnats jeunesse en jeu.",
-      "combats": [
-        {
-          "statut": "Main Event",
-          "combattant_a": "Eruka Hiromoto",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Ayumi Suzui",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Minimumweight (-47,6 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat pour le titre mondial WBC jeunesse des poids minimums."
-        },
-        {
-          "statut": "Co-Main Event",
-          "combattant_a": "Rento Miyazawa",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Junny Bugas",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Flyweight (-50,8 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Match pour le titre vacant WBC jeunesse des poids mouches."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Otoya Inuzuka",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Ryusho Endo",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Bantamweight (-53,5 kg)",
-          "rounds": "8 rounds",
-          "enjeu_et_analyse": "Titre Japon Youth bantam."
-        }
-      ]
-    },
-    {
-      "nom_gala": "Dynamic Glove on U-NEXT Vol.50",
-      "promoteur": "Teiken Promotions",
-      "date_iso": "2026-12-13",
-      "date_paris": "Nuit du Dimanche 13/12 au Lundi 14/12/2026",
-      "lieu": "Korakuen Hall, Tokyo, Japon",
-      "url_officielle": "https://boxmob.jp/",
-      "poster_url": "logos/teiken.svg",
-      "heure_debut_paris": "04h00",
-      "heure_ringwalk_paris": "vers 08h00",
-      "diffuseur_origine": "U-NEXT",
-      "diffuseur_france": "U-NEXT",
-      "enjeu_principal": "Réunion de boxe professionnelle japonaise au Korakuen Hall",
-      "presentation": "Nouvelle édition de la célèbre série Dynamic Glove au Korakuen Hall avec plusieurs combats de tout premier plan de la scène nippone.",
-      "combats": [
-        {
-          "statut": "Main Event",
-          "combattant_a": "Miyazawa Rento",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Junny Bugas",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Cruiser-weight (-90,7 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Combat de classe internationale pour les boxeurs engagés."
-        },
-        {
-          "statut": "Co-Main Event",
-          "combattant_a": "Inuzuka Otoya",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Endo Ryusho",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Paille (-47,6 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Duel explosif chez les poids pailles."
-        },
-        {
-          "statut": "Main Card",
-          "combattant_a": "Hiromoto Eruka",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Suzui Ayumi",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Mouche (-50,8 kg)",
-          "rounds": "8 rounds",
-          "enjeu_et_analyse": "Combat intense."
-        }
-      ]
-    },
-    {
-      "nom_gala": "Phoenix Battle : Renmei Yusei vs. Takahashi Shuta",
+      "nom_gala": "Phoenix Battle : Renmei Iwai vs. Shuta Takahashi",
       "promoteur": "Ohashi Promotions",
       "date_iso": "2026-12-16",
       "date_paris": "Mercredi 16/12/2026",
@@ -413,15 +242,15 @@
       "url_officielle": "https://boxmob.jp/sp/schedule/",
       "poster_url": "logos/ohashi.png",
       "heure_debut_paris": "11h00",
-      "heure_ringwalk_paris": "vers 13h00",
+      "heure_ringwalk_paris": "vers 13h00 (estimation)",
       "diffuseur_origine": "Lemino",
       "diffuseur_france": "N/C",
-      "enjeu_principal": "Championnat de la jeunesse japonaise des poids légers",
-      "presentation": "Réunion de boxe professionnelle japonaise au Korakuen Hall avec en point d'orgue le combat pour le titre de la jeunesse des poids légers.",
+      "enjeu_principal": "Titre Japon Youth des poids légers (-61,2 kg)",
+      "presentation": "Réunion de boxe professionnelle japonaise au Korakuen Hall mettant en vedette le combat pour le titre jeunesse des poids légers entre Renmei Iwai et Shuta Takahashi.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Renmei Yusei",
+          "combattant_a": "Renmei Iwai",
           "palmares_a": "N/C",
           "taille_a": "N/C",
           "combattant_b": "Shuta Takahashi",
@@ -429,7 +258,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids légers (-61,2 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Match pour le titre de la jeunesse japonaise des poids légers."
+          "enjeu_et_analyse": "Match pour le titre Japon Youth des poids légers entre espoirs nationaux."
         },
         {
           "statut": "Main Event",
@@ -446,7 +275,7 @@
       ]
     },
     {
-      "nom_gala": "Dynamic Glove : Nakatani Seiyuto vs. Debata Ritaro",
+      "nom_gala": "Dynamic Glove : Kiyoto Nakatani vs. Ritaro Debata",
       "promoteur": "Teiken Promotions",
       "date_iso": "2026-12-17",
       "date_paris": "Jeudi 17/12/2026",
@@ -454,15 +283,15 @@
       "url_officielle": "https://boxmob.jp/sp/schedule/",
       "poster_url": "logos/teiken.svg",
       "heure_debut_paris": "11h00",
-      "heure_ringwalk_paris": "vers 13h00",
+      "heure_ringwalk_paris": "vers 13h00 (estimation)",
       "diffuseur_origine": "Prime Video Boxing",
       "diffuseur_france": "N/C",
-      "enjeu_principal": "Championnat OPBF des poids lourds-légers",
-      "presentation": "Gala de la série Dynamic Glove à Tokyo mettant en jeu une ceinture continentale majeure de l'OPBF.",
+      "enjeu_principal": "Championnat OPBF Pacifique des poids lourds-légers (-90,7 kg)",
+      "presentation": "Gala majeur organisé par Teiken Promotions à Tokyo, avec en point d'orgue un championnat régional OPBF dans la catégorie des lourds-légers.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Seiyuto Nakatani",
+          "combattant_a": "Kiyoto Nakatani",
           "palmares_a": "N/C",
           "taille_a": "N/C",
           "combattant_b": "Ritaro Debata",
@@ -470,36 +299,36 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids lourds-légers (-90,7 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "Titre OPBF des poids lourds-légers en jeu entre deux cogneurs."
+          "enjeu_et_analyse": "Combat pour la ceinture OPBF des poids lourds-légers entre deux cogneurs locaux."
         }
       ]
     },
     {
-      "nom_gala": "Japanese Title Match : Tajima Brandon Mitsuro vs. Nattapong Plangpimai",
-      "promoteur": "Teiken Promotions",
+      "nom_gala": "Phoenix Battle : Brandon Mitsuro Tajima vs. Natapong Plangpimai",
+      "promoteur": "Ohashi Promotions",
       "date_iso": "2026-12-18",
       "date_paris": "Vendredi 18/12/2026",
       "lieu": "Korakuen Hall, Tokyo, Japon",
       "url_officielle": "https://boxmob.jp/sp/schedule/",
       "poster_url": "logos/ohashi.png",
       "heure_debut_paris": "11h00",
-      "heure_ringwalk_paris": "vers 13h00",
+      "heure_ringwalk_paris": "vers 13h00 (estimation)",
       "diffuseur_origine": "Lemino",
       "diffuseur_france": "N/C",
-      "enjeu_principal": "Championnat du Japon des poids super-moyens",
-      "presentation": "Championnat national japonais des poids super-moyens au prestigieux Korakuen Hall de Tokyo.",
+      "enjeu_principal": "Championnat du Japon des poids super-moyens (-76,2 kg)",
+      "presentation": "Soirée de championnats nationaux au Japon avec un combat explosif chez les super-moyens orchestré par les promotions Ohashi.",
       "combats": [
         {
           "statut": "Main Event",
           "combattant_a": "Brandon Mitsuro Tajima",
           "palmares_a": "N/C",
           "taille_a": "N/C",
-          "combattant_b": "Nattapong Plangpimai",
+          "combattant_b": "Natapong Plangpimai",
           "palmares_b": "N/C",
           "taille_b": "N/C",
           "categorie_kg": "Poids super-moyens (-76,2 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Défense de titre national très attendue dans la catégorie des super-moyens."
+          "enjeu_et_analyse": "Défense de titre national au Japon dans la division des super-moyens."
         },
         {
           "statut": "Main Event",
@@ -516,7 +345,7 @@
       ]
     },
     {
-      "nom_gala": "Zen Nihon Shinjin-O Finals",
+      "nom_gala": "All-Japan Rookie King Finals 2026",
       "promoteur": "JBC / Korakuen Hall",
       "date_iso": "2026-12-19",
       "date_paris": "Nuit du Samedi 19/12 au Dimanche 20/12/2026",
@@ -524,11 +353,11 @@
       "url_officielle": "https://boxmob.jp/sp/schedule/",
       "poster_url": "logos/boxe-japon.svg",
       "heure_debut_paris": "03h00",
-      "heure_ringwalk_paris": "vers 05h00",
-      "diffuseur_origine": "Boxmob TV",
+      "heure_ringwalk_paris": "vers 07h00 (estimation)",
+      "diffuseur_origine": "Boxmob / Korakuen Live",
       "diffuseur_france": "N/C",
-      "enjeu_principal": "Finales du tournoi national All-Japan Rookie King",
-      "presentation": "Tournoi final couronnant les meilleurs espoirs et rookies de l'année à travers tout le Japon.",
+      "enjeu_principal": "Finales du Tournoi All-Japan Rookie King 2026",
+      "presentation": "La grande finale annuelle des Rookie Kings du Japon, réunissant les meilleurs espoirs de l'archipel s'affrontant pour la suprématie nationale dans plusieurs divisions.",
       "combats": [
         {
           "statut": "Main Event",
@@ -540,24 +369,24 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids super-coqs (-55,3 kg)",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Finale du tournoi All-Japan Rookie King en 5 rounds intenses."
+          "enjeu_et_analyse": "Finale du tournoi All-Japan Rookie King en 5 rounds chez les super-coqs."
         }
       ]
     },
     {
-      "nom_gala": "Japanese Title Match : Kyohara Kazuki vs. Nonaka Yuki",
-      "promoteur": "JBC / Korakuen Hall",
+      "nom_gala": "Dynamic Glove : Kazuki Kyohara vs. Yuki Nonaka",
+      "promoteur": "Teiken Promotions",
       "date_iso": "2026-12-20",
       "date_paris": "Dimanche 20/12/2026",
-      "lieu": "Tokyo, Japon",
+      "lieu": "Korakuen Hall, Tokyo, Japon",
       "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/boxe-japon.svg",
+      "poster_url": "logos/teiken.svg",
       "heure_debut_paris": "09h00",
-      "heure_ringwalk_paris": "vers 11h30",
-      "diffuseur_origine": "N/C",
+      "heure_ringwalk_paris": "vers 12h00 (estimation)",
+      "diffuseur_origine": "Prime Video Boxing",
       "diffuseur_france": "N/C",
-      "enjeu_principal": "Championnat du Japon des poids welters",
-      "presentation": "Choc pour le titre national japonais des poids welters entre Kyohara et le vétéran Nonaka.",
+      "enjeu_principal": "Championnat du Japon des poids welters (-66,6 kg)",
+      "presentation": "Grand rendez-vous de fin d'année au Korakuen Hall avec un championnat national très disputé chez les poids welters entre le vétéran Yuki Nonaka et Kazuki Kyohara.",
       "combats": [
         {
           "statut": "Main Event",
@@ -567,9 +396,9 @@
           "combattant_b": "Yuki Nonaka",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Poids welters (-66,7 kg)",
+          "categorie_kg": "Poids welters (-66,6 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Titre national des poids welters en jeu avec une opposition de style."
+          "enjeu_et_analyse": "Choc pour le titre national des poids welters entre expérience et jeunesse."
         }
       ]
     }
