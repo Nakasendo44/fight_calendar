@@ -131,19 +131,19 @@
       ]
     },
     {
-      "nom_gala": "Jarrell Miller vs. Tony Yoka",
+      "nom_gala": "Miller vs. Yoka",
       "promoteur": "Matchroom Boxing",
       "date_iso": "2026-12-20",
       "date_paris": "Dimanche 20/12/2026",
-      "lieu": "StateHouse Forecourt (Opposite Conference Centre), Accra, Ghana",
+      "lieu": "StateHouse Forecourt, Accra, Ghana",
       "url_officielle": "https://www.matchroomboxing.com/events/miller-vs-yoka/",
       "poster_url": "logos/matchroom.png",
-      "heure_debut_paris": "18h00",
+      "heure_debut_paris": "19h00",
       "heure_ringwalk_paris": "vers 22h30",
       "diffuseur_origine": "DAZN",
-      "diffuseur_france": "DAZN France",
-      "enjeu_principal": "Choc explosif chez les poids lourds en terres africaines",
-      "presentation": "Matchroom Boxing pose ses valises au Ghana pour un événement marquant chez les lourds opposant l'Américain Jarrell Miller au Français Tony Yoka. Une sous-carte riche en talents locaux et internationaux complète cette grande soirée de boxe.",
+      "diffuseur_france": "DAZN",
+      "enjeu_principal": "Combat poids lourds international",
+      "presentation": "Le poids lourd Jarrell Miller affronte l'ancien champion olympique Tony Yoka dans un duel crucial pour la relance de leurs carrières respectives. L'événement se déroule en plein air à Accra, marquant une étape importante pour la boxe internationale en Afrique.",
       "combats": [
         {
           "statut": "Main Event",
@@ -155,19 +155,19 @@
           "taille_b": "2m01",
           "categorie_kg": "Poids lourds (+90,7 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat crucial pour relancer la carrière des deux hommes dans la catégorie reine."
+          "enjeu_et_analyse": "Duel de poids lourds entre la puissance de Miller et la technique de Yoka."
         },
         {
-          "statut": "Co-Main Event",
+          "statut": "Undercard",
           "combattant_a": "Theo Allotey",
           "palmares_a": "15-0-0, 11 KOs",
           "taille_a": "N/C",
           "combattant_b": "Charlie Edwards",
           "palmares_b": "21-3-0, 7 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Poids mouches (-50,8 kg)",
+          "categorie_kg": "Poids coqs (-53,5 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Duel intense pour les places qualificatives dans les classements internationaux."
+          "enjeu_et_analyse": "Duel technique entre deux boxeurs expérimentés."
         },
         {
           "statut": "Undercard",
@@ -177,9 +177,9 @@
           "combattant_b": "Reece Bellotti",
           "palmares_b": "20-8-0, 15 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Poids super-plumes (-59,0 kg)",
-          "rounds": "8 rounds",
-          "enjeu_et_analyse": "Test important pour le prospect."
+          "categorie_kg": "Poids plumes (-57,2 kg)",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Takyi cherche à maintenir son invincibilité."
         },
         {
           "statut": "Undercard",
@@ -189,9 +189,9 @@
           "combattant_b": "Elvis Ahorgah",
           "palmares_b": "15-4-0, 13 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Poids lourds (+90,7 kg)",
+          "categorie_kg": "Poids super-moyens (-76,2 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Affrontement explosif entre puncheurs locaux."
+          "enjeu_et_analyse": "Choc local entre deux puncheurs ghanéens."
         },
         {
           "statut": "Undercard",
@@ -316,7 +316,7 @@
       ]
     },
     {
-      "nom_gala": "Nakatani Kiyoto vs. Debata Rikitaro",
+      "nom_gala": "OPBF Title Match: Nakatani vs. Debata",
       "promoteur": "JBC / Korakuen Hall",
       "date_iso": "2026-12-17",
       "date_paris": "Jeudi 17/12/2026",
@@ -328,24 +328,24 @@
       "diffuseur_origine": "Boxing Mobile",
       "diffuseur_france": "Aucun",
       "enjeu_principal": "Titre OPBF Cruiserweight",
-      "presentation": "Championnat régional OPBF dans la catégorie des poids lourds-légers au Korakuen Hall. Nakatani Kiyoto défend son titre face à Debata Rikitaro.",
+      "presentation": "Soirée de championnat régional au Korakuen Hall. Le titre OPBF des poids lourds-légers est en jeu.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Nakatani Kiyoto",
+          "combattant_a": "Seito Nakatani",
           "palmares_a": "N/C",
           "taille_a": "N/C",
-          "combattant_b": "Debata Rikitaro",
+          "combattant_b": "Rikitaro Debata",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Poids lourds-légers (-90,7 kg)",
+          "categorie_kg": "Cruiserweight (-90,7 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "Combat pour le titre OPBF des poids lourds-légers."
+          "enjeu_et_analyse": "Combat pour le titre vacant OPBF. Nakatani cherche à s'imposer face à l'expérimenté Debata."
         }
       ]
     },
     {
-      "nom_gala": "Tajima Brandon Mitsuro vs. Nataphon Plangpimai",
+      "nom_gala": "Japan Title Match: Tajima vs. Planpimai",
       "promoteur": "JBC / Korakuen Hall",
       "date_iso": "2026-12-18",
       "date_paris": "Vendredi 18/12/2026",
@@ -357,8 +357,20 @@
       "diffuseur_origine": "Boxing Mobile",
       "diffuseur_france": "Aucun",
       "enjeu_principal": "Titre Japonais Super-Moyens",
-      "presentation": "Championnat national japonais des poids super-moyens. Le puissant Tajima Brandon Mitsuro affronte le challenger Nataphon Plangpimai.",
+      "presentation": "Défense de titre national au Japon dans la catégorie des super-moyens.",
       "combats": [
+        {
+          "statut": "Main Event",
+          "combattant_a": "Brandon Mitsuro Tajima",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Nattapon Planpimai",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Super-moyens (-76,2 kg)",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Tajima défend sa ceinture nationale contre le challenger thaïlandais Planpimai."
+        },
         {
           "statut": "Main Event",
           "combattant_a": "Tajima Brandon Mitsuro",
@@ -370,18 +382,6 @@
           "categorie_kg": "Poids super-moyens (-76,2 kg)",
           "rounds": "10 rounds",
           "enjeu_et_analyse": "Combat pour le titre national japonais des super-moyens."
-        },
-        {
-          "statut": "Main Event",
-          "combattant_a": "Brandon Mitsuro Tajima",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Natapon Planpimai",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Super middleweight (-76,2 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Défense de titre national japonais des super-moyens."
         }
       ]
     },
@@ -415,7 +415,7 @@
       ]
     },
     {
-      "nom_gala": "Kyohara Kazuki vs. Nonaka Yuki",
+      "nom_gala": "Japan Title Match: Kyohara vs. Nonaka",
       "promoteur": "JBC / Korakuen Hall",
       "date_iso": "2026-12-20",
       "date_paris": "Dimanche 20/12/2026",
@@ -426,25 +426,25 @@
       "heure_ringwalk_paris": "vers 13h00",
       "diffuseur_origine": "Boxing Mobile",
       "diffuseur_france": "Aucun",
-      "enjeu_principal": "Titre Japonais Welters",
-      "presentation": "Championnat national japonais des poids welters. Kyohara Kazuki défie le vétéran Nonaka Yuki pour la ceinture nationale.",
+      "enjeu_principal": "Titre Japonais Welterweight",
+      "presentation": "Choc pour le titre national des poids welters au Korakuen Hall.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Kyohara Kazuki",
+          "combattant_a": "Kazuki Kyohara",
           "palmares_a": "N/C",
           "taille_a": "N/C",
-          "combattant_b": "Nonaka Yuki",
+          "combattant_b": "Yuki Nonaka",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Poids welters (-66,7 kg)",
+          "categorie_kg": "Welterweight (-66,7 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat pour le titre national japonais des poids welters."
+          "enjeu_et_analyse": "Kyohara affronte le vétéran Nonaka pour la couronne nationale japonaise."
         }
       ]
     },
     {
-      "nom_gala": "Shibata Takafumi vs. Kobayashi Takahiko",
+      "nom_gala": "Japan Youth Title: Shibata vs. Kobayashi",
       "promoteur": "JBC / Korakuen Hall",
       "date_iso": "2026-12-23",
       "date_paris": "Mercredi 23/12/2026",
@@ -455,20 +455,32 @@
       "heure_ringwalk_paris": "vers 12h00",
       "diffuseur_origine": "Boxing Mobile",
       "diffuseur_france": "Aucun",
-      "enjeu_principal": "Titre Japonais Welters",
-      "presentation": "Championnat national japonais des poids welters organisé à Osaka. Shibata Takafumi affronte Kobayashi Takahiko pour le titre vacant.",
+      "enjeu_principal": "Titre Japonais Youth Flyweight",
+      "presentation": "Gala organisé à Osaka mettant en vedette des espoirs nationaux.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Shibata Takafumi",
+          "combattant_a": "Takafumi Shibata",
           "palmares_a": "N/C",
           "taille_a": "N/C",
-          "combattant_b": "Kobayashi Takahiko",
+          "combattant_b": "Takahiko Kobayashi",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Poids welters (-66,7 kg)",
+          "categorie_kg": "Flyweight (-50,8 kg)",
+          "rounds": "8 rounds",
+          "enjeu_et_analyse": "Combat pour le titre Youth japonais entre Shibata et Kobayashi."
+        },
+        {
+          "statut": "Co-Main Event",
+          "combattant_a": "Riku Hashimoto",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Fuma Uno",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Super-flyweight (-52,2 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat pour le titre national japonais des poids welters."
+          "enjeu_et_analyse": "Duel pour le titre WBO féminin des super-mouches."
         }
       ]
     }
