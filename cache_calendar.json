@@ -138,12 +138,12 @@
       "lieu": "StateHouse Forecourt, Accra, Ghana",
       "url_officielle": "https://www.matchroomboxing.com/events/miller-vs-yoka/",
       "poster_url": "logos/matchroom.png",
-      "heure_debut_paris": "19h00",
+      "heure_debut_paris": "18h00",
       "heure_ringwalk_paris": "vers 22h30",
       "diffuseur_origine": "DAZN",
-      "diffuseur_france": "DAZN",
-      "enjeu_principal": "Combat poids lourds international",
-      "presentation": "Le poids lourd Jarrell Miller affronte l'ancien champion olympique Tony Yoka dans un duel crucial pour la relance de leurs carrières respectives. L'événement se déroule en plein air à Accra, marquant une étape importante pour la boxe internationale en Afrique.",
+      "diffuseur_france": "DAZN France",
+      "enjeu_principal": "Choc des poids lourds en terrain africain",
+      "presentation": "Le géant américain Jarrell Miller affronte le champion olympique français Tony Yoka lors d'un gala d'envergure organisé par Matchroom Boxing à Accra au Ghana.",
       "combats": [
         {
           "statut": "Main Event",
@@ -155,19 +155,19 @@
           "taille_b": "2m01",
           "categorie_kg": "Poids lourds (+90,7 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Duel de poids lourds entre la puissance de Miller et la technique de Yoka."
+          "enjeu_et_analyse": "Test capital pour les deux boxeurs pour se relancer dans la course aux titres mondiaux des lourds."
         },
         {
-          "statut": "Undercard",
+          "statut": "Co-Main Event",
           "combattant_a": "Theo Allotey",
           "palmares_a": "15-0-0, 11 KOs",
           "taille_a": "N/C",
           "combattant_b": "Charlie Edwards",
           "palmares_b": "21-3-0, 7 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Poids coqs (-53,5 kg)",
+          "categorie_kg": "Poids mouches (-50,8 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Duel technique entre deux boxeurs expérimentés."
+          "enjeu_et_analyse": "Duel explosif entre espoir et expérience."
         },
         {
           "statut": "Undercard",
@@ -177,9 +177,9 @@
           "combattant_b": "Reece Bellotti",
           "palmares_b": "20-8-0, 15 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Poids plumes (-57,2 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Takyi cherche à maintenir son invincibilité."
+          "categorie_kg": "Poids super-plumes (-59,0 kg)",
+          "rounds": "8 rounds",
+          "enjeu_et_analyse": "Combat de placement."
         },
         {
           "statut": "Undercard",
@@ -189,9 +189,33 @@
           "combattant_b": "Elvis Ahorgah",
           "palmares_b": "15-4-0, 13 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Poids super-moyens (-76,2 kg)",
+          "categorie_kg": "Poids lourds (+90,7 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Choc local entre deux puncheurs ghanéens."
+          "enjeu_et_analyse": "Affrontement local."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Odel Kamara",
+          "palmares_a": "2-0-0, 1 KOs",
+          "taille_a": "N/C",
+          "combattant_b": "N/C N/C",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids moyens (-72,6 kg)",
+          "rounds": "6 rounds",
+          "enjeu_et_analyse": "Gros prospect."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Divine Omojor",
+          "palmares_a": "1-0-0, 1 KOs",
+          "taille_a": "N/C",
+          "combattant_b": "N/C N/C",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids welters (-66,7 kg)",
+          "rounds": "4 rounds",
+          "enjeu_et_analyse": "Combat d'ouverture."
         },
         {
           "statut": "Undercard",
@@ -345,20 +369,32 @@
       ]
     },
     {
-      "nom_gala": "Japan Title Match: Tajima vs. Planpimai",
-      "promoteur": "JBC / Korakuen Hall",
+      "nom_gala": "Phoenix Battle: Brandon Mitsuro Tajima vs. Nataphon Plangpimai",
+      "promoteur": "Ohashi Promotions",
       "date_iso": "2026-12-18",
       "date_paris": "Vendredi 18/12/2026",
-      "lieu": "Korakuen Hall, Tokyo, Japon",
+      "lieu": "Japon",
       "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/boxe-japon.svg",
+      "poster_url": "logos/ohashi.png",
       "heure_debut_paris": "10h00",
       "heure_ringwalk_paris": "vers 13h00",
-      "diffuseur_origine": "Boxing Mobile",
+      "diffuseur_origine": "Lemino",
       "diffuseur_france": "Aucun",
-      "enjeu_principal": "Titre Japonais Super-Moyens",
-      "presentation": "Défense de titre national au Japon dans la catégorie des super-moyens.",
+      "enjeu_principal": "Titre national japonais des poids super-moyens (-76,2 kg)",
+      "presentation": "Brandon Mitsuro Tajima défend son titre national japonais dans un combat crucial pour sa progression. Il affronte le challenger thaïlandais Nataphon Plangpimai dans une confrontation prévue pour le titre.",
       "combats": [
+        {
+          "statut": "Main Event",
+          "combattant_a": "Brandon Mitsuro Tajima",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Nataphon Plangpimai",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Super-moyens (-76,2 kg)",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Titre national japonais en jeu. Tajima cherche à confirmer sa domination locale face à un adversaire étranger."
+        },
         {
           "statut": "Main Event",
           "combattant_a": "Brandon Mitsuro Tajima",
@@ -370,64 +406,52 @@
           "categorie_kg": "Super-moyens (-76,2 kg)",
           "rounds": "10 rounds",
           "enjeu_et_analyse": "Tajima défend sa ceinture nationale contre le challenger thaïlandais Planpimai."
-        },
-        {
-          "statut": "Main Event",
-          "combattant_a": "Tajima Brandon Mitsuro",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Nataphon Plangpimai",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids super-moyens (-76,2 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat pour le titre national japonais des super-moyens."
         }
       ]
     },
     {
-      "nom_gala": "Kobayashi Ren vs. Takaoka Kenshin",
-      "promoteur": "JBC / Korakuen Hall",
+      "nom_gala": "Dynamic Glove: Ren Kobayashi vs. Kenshin Takaoka",
+      "promoteur": "Teiken Promotions",
       "date_iso": "2026-12-19",
       "date_paris": "Samedi 19/12/2026",
       "lieu": "Korakuen Hall, Tokyo, Japon",
       "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/boxe-japon.svg",
-      "heure_debut_paris": "10h00",
-      "heure_ringwalk_paris": "vers 12h30",
-      "diffuseur_origine": "Boxing Mobile",
+      "poster_url": "logos/teiken.svg",
+      "heure_debut_paris": "09h00",
+      "heure_ringwalk_paris": "vers 12h00",
+      "diffuseur_origine": "Prime Video",
       "diffuseur_france": "Aucun",
-      "enjeu_principal": "Tournoi All-Japan Rookie King",
-      "presentation": "Finale du tournoi des nouveaux rois (Rookie King) dans la catégorie des poids super-coqs. Un duel entre espoirs japonais au Korakuen Hall.",
+      "enjeu_principal": "Tournoi All-Japan Rookie King - Super-coqs (-55,3 kg)",
+      "presentation": "Le Korakuen Hall accueille la finale du tournoi des nouveaux rois du Japon. Ce combat met en vedette les espoirs Ren Kobayashi et Kenshin Takaoka.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Kobayashi Ren",
+          "combattant_a": "Ren Kobayashi",
           "palmares_a": "N/C",
           "taille_a": "N/C",
-          "combattant_b": "Takaoka Kenshin",
+          "combattant_b": "Kenshin Takaoka",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Poids super-coqs (-55,3 kg)",
+          "categorie_kg": "Super-coqs (-55,3 kg)",
           "rounds": "5 rounds",
-          "enjeu_et_analyse": "Finale du tournoi Rookie King des poids super-coqs."
+          "enjeu_et_analyse": "Finale du tournoi Rookie King. Duel entre deux espoirs invaincus pour le titre de meilleur débutant."
         }
       ]
     },
     {
-      "nom_gala": "Japan Title Match: Kyohara vs. Nonaka",
+      "nom_gala": "JBC Championship: Kazuki Kyohara vs. Yuki Nonaka",
       "promoteur": "JBC / Korakuen Hall",
       "date_iso": "2026-12-20",
       "date_paris": "Dimanche 20/12/2026",
-      "lieu": "Korakuen Hall, Tokyo, Japon",
+      "lieu": "Japon",
       "url_officielle": "https://boxmob.jp/sp/schedule/",
       "poster_url": "logos/boxe-japon.svg",
-      "heure_debut_paris": "10h00",
-      "heure_ringwalk_paris": "vers 13h00",
-      "diffuseur_origine": "Boxing Mobile",
+      "heure_debut_paris": "09h00",
+      "heure_ringwalk_paris": "vers 12h00",
+      "diffuseur_origine": "JBC",
       "diffuseur_france": "Aucun",
-      "enjeu_principal": "Titre Japonais Welterweight",
-      "presentation": "Choc pour le titre national des poids welters au Korakuen Hall.",
+      "enjeu_principal": "Titre national japonais des poids welters (-66,7 kg)",
+      "presentation": "Un affrontement majeur pour le titre national japonais des poids welters. Kazuki Kyohara défie le vétéran Yuki Nonaka pour la ceinture vacante.",
       "combats": [
         {
           "statut": "Main Event",
@@ -437,14 +461,14 @@
           "combattant_b": "Yuki Nonaka",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Welterweight (-66,7 kg)",
+          "categorie_kg": "Welters (-66,7 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Kyohara affronte le vétéran Nonaka pour la couronne nationale japonaise."
+          "enjeu_et_analyse": "Combat pour le titre national. Kyohara affronte l'expérience de Nonaka dans un duel tactique."
         }
       ]
     },
     {
-      "nom_gala": "Japan Youth Title: Shibata vs. Kobayashi",
+      "nom_gala": "G-Tsuda Promotions: Takafumi Shibata vs. Takahiko Kobayashi",
       "promoteur": "JBC / Korakuen Hall",
       "date_iso": "2026-12-23",
       "date_paris": "Mercredi 23/12/2026",
@@ -453,10 +477,10 @@
       "poster_url": "logos/boxe-japon.svg",
       "heure_debut_paris": "09h00",
       "heure_ringwalk_paris": "vers 12h00",
-      "diffuseur_origine": "Boxing Mobile",
+      "diffuseur_origine": "JBC",
       "diffuseur_france": "Aucun",
-      "enjeu_principal": "Titre Japonais Youth Flyweight",
-      "presentation": "Gala organisé à Osaka mettant en vedette des espoirs nationaux.",
+      "enjeu_principal": "Titre national japonais Youth des poids mouches (-50,8 kg)",
+      "presentation": "Gala organisé à Osaka mettant en jeu le titre national Youth. Takafumi Shibata affronte Takahiko Kobayashi dans un duel de jeunes talents.",
       "combats": [
         {
           "statut": "Main Event",
@@ -466,9 +490,9 @@
           "combattant_b": "Takahiko Kobayashi",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Flyweight (-50,8 kg)",
+          "categorie_kg": "Mouches (-50,8 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Combat pour le titre Youth japonais entre Shibata et Kobayashi."
+          "enjeu_et_analyse": "Titre national Youth en jeu. Duel pour la suprématie chez les jeunes poids mouches."
         },
         {
           "statut": "Co-Main Event",
@@ -478,9 +502,9 @@
           "combattant_b": "Fuma Uno",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Super-flyweight (-52,2 kg)",
+          "categorie_kg": "Super-mouches (-52,2 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Duel pour le titre WBO féminin des super-mouches."
+          "enjeu_et_analyse": "Combat pour le titre mondial WBO féminin."
         }
       ]
     }
