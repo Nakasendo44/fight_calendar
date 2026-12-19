@@ -208,19 +208,19 @@
       ]
     },
     {
-      "nom_gala": "Miller vs. Yoka",
+      "nom_gala": "Miller vs Yoka",
       "promoteur": "Matchroom Boxing",
       "date_iso": "2026-12-20",
       "date_paris": "Dimanche 20/12/2026",
       "lieu": "StateHouse Forecourt, Accra, Ghana",
       "url_officielle": "https://www.matchroomboxing.com/events/miller-vs-yoka/",
       "poster_url": "logos/matchroom.png",
-      "heure_debut_paris": "19h00",
-      "heure_ringwalk_paris": "vers 23h00",
+      "heure_debut_paris": "18h00",
+      "heure_ringwalk_paris": "vers 22h30",
       "diffuseur_origine": "DAZN",
       "diffuseur_france": "DAZN France",
-      "enjeu_principal": "Choc des poids lourds au Ghana",
-      "presentation": "Le fantasque Jarrell Miller affronte le champion français Tony Yoka dans un combat capital chez les poids lourds organisé par Matchroom Boxing à Accra.",
+      "enjeu_principal": "Choc explosif chez les poids lourds (+90,7 kg)",
+      "presentation": "Jarrell Miller affronte le champion olympique français Tony Yoka lors d'un combat crucial pour s'imposer dans la hiérarchie mondiale des poids lourds à Accra, au Ghana.",
       "combats": [
         {
           "statut": "Main Event",
@@ -231,8 +231,8 @@
           "palmares_b": "15-3-0, 12 KOs",
           "taille_b": "2m01",
           "categorie_kg": "Poids lourds (+90,7 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Combat de relance majeur dans la catégorie reine."
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Un test de robustesse et d'allonge entre la pression constante de Miller et la boxe technique de Yoka."
         },
         {
           "statut": "Co-Main Event",
@@ -242,9 +242,9 @@
           "combattant_b": "Charlie Edwards",
           "palmares_b": "21-3-0, 7 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "-50,8 kg",
+          "categorie_kg": "Poids mouches (-50,8 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Affrontement technique."
+          "enjeu_et_analyse": "Combat intense entre deux stylistes."
         },
         {
           "statut": "Undercard",
@@ -252,35 +252,35 @@
           "palmares_a": "9-0-0, 9 KOs",
           "taille_a": "N/C",
           "combattant_b": "Reece Bellotti",
-          "palmares_b": "20-15-0, 15 KOs",
+          "palmares_b": "20-8-0, 15 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "-59 kg",
+          "categorie_kg": "Poids super-plumes (-59,0 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Test important."
+          "enjeu_et_analyse": "Test explosif."
         },
         {
           "statut": "Undercard",
           "combattant_a": "Jonathan Tetteh",
-          "palmares_a": "12-11-0, 11 KOs",
+          "palmares_a": "12-0-0, 11 KOs",
           "taille_a": "N/C",
           "combattant_b": "Elvis Ahorgah",
           "palmares_b": "15-4-0, 13 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Poids lourds",
+          "categorie_kg": "Poids lourds (+90,7 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Explosion de puissance."
+          "enjeu_et_analyse": "Affrontement de puissance."
         },
         {
           "statut": "Undercard",
           "combattant_a": "Odel Kamara",
-          "palmares_a": "2-1-0, 1 KO",
+          "palmares_a": "2-0-0, 1 KO",
           "taille_a": "N/C",
           "combattant_b": "Divine Omojor",
-          "palmares_b": "1-1-0, 1 KO",
+          "palmares_b": "1-0-0, 1 KO",
           "taille_b": "N/C",
-          "categorie_kg": "Poids moyens",
+          "categorie_kg": "Poids moyens (-72,6 kg)",
           "rounds": "4 rounds",
-          "enjeu_et_analyse": "Jeunes talents."
+          "enjeu_et_analyse": "Espoirs en développement."
         },
         {
           "statut": "Undercard",
@@ -412,35 +412,6 @@
   ],
   "boxe-japon": [
     {
-      "nom_gala": "OPBF Title Match: Nakatani vs. Debata",
-      "promoteur": "JBC / Korakuen Hall",
-      "date_iso": "2026-12-17",
-      "date_paris": "Jeudi 17/12/2026",
-      "lieu": "Korakuen Hall, Tokyo, Japon",
-      "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/boxe-japon.svg",
-      "heure_debut_paris": "10h00",
-      "heure_ringwalk_paris": "vers 13h00",
-      "diffuseur_origine": "Boxing Mobile",
-      "diffuseur_france": "Aucun",
-      "enjeu_principal": "Titre OPBF Cruiserweight",
-      "presentation": "Soirée de championnat régional au Korakuen Hall. Le titre OPBF des poids lourds-légers est en jeu.",
-      "combats": [
-        {
-          "statut": "Main Event",
-          "combattant_a": "Seito Nakatani",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Rikitaro Debata",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Cruiserweight (-90,7 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Combat pour le titre vacant OPBF. Nakatani cherche à s'imposer face à l'expérimenté Debata."
-        }
-      ]
-    },
-    {
       "nom_gala": "Phoenix Battle: Brandon Mitsuro Tajima vs. Nataphon Plangpimai",
       "promoteur": "Ohashi Promotions",
       "date_iso": "2026-12-18",
@@ -511,19 +482,19 @@
       ]
     },
     {
-      "nom_gala": "Kazuki Kyohara vs. Yuki Nonaka",
-      "promoteur": "JBC / Korakuen Hall",
+      "nom_gala": "Dynamic Glove : Kazuki Kyohara vs. Yuki Nonaka",
+      "promoteur": "Teiken Promotions",
       "date_iso": "2026-12-20",
       "date_paris": "Dimanche 20/12/2026",
       "lieu": "Korakuen Hall, Tokyo, Japon",
-      "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/boxe-japon.svg",
+      "url_officielle": "https://boxmob.jp/",
+      "poster_url": "logos/ohashi.png",
       "heure_debut_paris": "09h00",
-      "heure_ringwalk_paris": "vers 12h00",
-      "diffuseur_origine": "Boxing Mobile",
-      "diffuseur_france": "Aucun",
-      "enjeu_principal": "Titre de champion du Japon des poids welters",
-      "presentation": "Le Korakuen Hall accueille ce choc national pour la ceinture japonaise des poids welters. Un affrontement tactique entre deux boxeurs locaux cherchant la suprématie nationale.",
+      "heure_ringwalk_paris": "vers 11h30",
+      "diffuseur_origine": "Lemino",
+      "diffuseur_france": "N/C",
+      "enjeu_principal": "Titre du Japon des poids welters (-66,7 kg)",
+      "presentation": "Affrontement au sommet pour le titre national des poids welters au prestigieux Korakuen Hall de Tokyo.",
       "combats": [
         {
           "statut": "Main Event",
@@ -535,36 +506,36 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids welters (-66,7 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat pour le titre national japonais des poids welters."
+          "enjeu_et_analyse": "Championnat du Japon des poids welters très attendu entre deux boxeurs d'expérience."
         }
       ]
     },
     {
-      "nom_gala": "Takahumi Shibata vs. Takuhiko Kobayashi",
-      "promoteur": "JBC / Korakuen Hall",
+      "nom_gala": "Ohashi Promotions : Takafumi Shibata vs. Toshihiko Kobayashi",
+      "promoteur": "Ohashi Promotions",
       "date_iso": "2026-12-23",
       "date_paris": "Mercredi 23/12/2026",
-      "lieu": "Sakai City Industrial Promotion Center, Osaka, Japon",
-      "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/boxe-japon.svg",
+      "lieu": "Sakai City Industry Promotion Center, Osaka, Japon",
+      "url_officielle": "https://boxmob.jp/",
+      "poster_url": "logos/ohashi.png",
       "heure_debut_paris": "09h00",
-      "heure_ringwalk_paris": "vers 12h00",
-      "diffuseur_origine": "Boxing Mobile",
-      "diffuseur_france": "Aucun",
-      "enjeu_principal": "Titre de champion du Japon Youth des poids mouches",
-      "presentation": "Gala organisé à Osaka mettant en vedette des espoirs locaux pour le titre Youth. Un événement crucial pour le développement des jeunes talents japonais.",
+      "heure_ringwalk_paris": "vers 11h00",
+      "diffuseur_origine": "Lemino",
+      "diffuseur_france": "N/C",
+      "enjeu_principal": "Titre de la jeunesse japonaise des poids mouches (-50,8 kg)",
+      "presentation": "Gala majeur se tenant à Osaka avec la jeunesse japonaise et des combats internationaux à l'honneur.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Takahumi Shibata",
+          "combattant_a": "Takafumi Shibata",
           "palmares_a": "N/C",
           "taille_a": "N/C",
-          "combattant_b": "Takuhiko Kobayashi",
+          "combattant_b": "Toshihiko Kobayashi",
           "palmares_b": "N/C",
           "taille_b": "N/C",
           "categorie_kg": "Poids mouches (-50,8 kg)",
-          "rounds": "8 rounds",
-          "enjeu_et_analyse": "Combat pour le titre national Youth des poids mouches."
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Combat pour le titre vacant de la jeunesse japonaise des poids mouches."
         },
         {
           "statut": "Co-Main Event",
@@ -576,28 +547,28 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids super-mouches (-52,2 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat pour le titre mondial WBO féminin."
+          "enjeu_et_analyse": "Choc explosif en super-mouches."
         }
       ]
     },
     {
-      "nom_gala": "Mizuki Hiruta vs. Stephanie Silva",
-      "promoteur": "Ohashi Promotions",
+      "nom_gala": "JBC / Korakuen Hall : Mizuki Hotta vs. Stephanie Silva",
+      "promoteur": "JBC / Korakuen Hall",
       "date_iso": "2026-12-25",
       "date_paris": "Vendredi 25/12/2026",
-      "lieu": "Tokyo, Japon",
-      "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/ohashi.png",
-      "heure_debut_paris": "10h00",
-      "heure_ringwalk_paris": "vers 13h00",
-      "diffuseur_origine": "Lemino",
-      "diffuseur_france": "Aucun",
-      "enjeu_principal": "Titre de championne du Japon des poids super-mouches",
-      "presentation": "La championne Mizuki Hiruta défend son titre national lors de ce gala de fin d'année. Un combat de haut niveau dans la catégorie féminine des super-mouches.",
+      "lieu": "Korakuen Hall, Tokyo, Japon",
+      "url_officielle": "https://boxmob.jp/",
+      "poster_url": "logos/unext.png",
+      "heure_debut_paris": "09h00",
+      "heure_ringwalk_paris": "vers 11h30",
+      "diffuseur_origine": "U-NEXT",
+      "diffuseur_france": "N/C",
+      "enjeu_principal": "Titre du Japon des poids super-mouches (-52,2 kg)",
+      "presentation": "Soirée de boxe professionnelle de fin d'année organisée au Korakuen Hall de Tokyo.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Mizuki Hiruta",
+          "combattant_a": "Mizuki Hotta",
           "palmares_a": "N/C",
           "taille_a": "N/C",
           "combattant_b": "Stephanie Silva",
@@ -605,7 +576,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids super-mouches (-52,2 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Défense de titre national pour Mizuki Hiruta."
+          "enjeu_et_analyse": "Combat pour le titre du Japon des poids super-mouches."
         }
       ]
     }
