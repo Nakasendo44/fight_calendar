@@ -1,197 +1,19 @@
 {
   "boxe-monde": [
     {
-      "nom_gala": "Haney vs. Paro",
-      "promoteur": "Top Rank",
-      "date_iso": "2026-12-19",
-      "date_paris": "Nuit du Samedi 19/12 au Dimanche 20/12/2026",
-      "lieu": "Chase Center, San Francisco, États-Unis",
-      "url_officielle": "https://box.live/fights/haney-vs-paro/",
-      "poster_url": "logos/toprank.png",
-      "heure_debut_paris": "02h00",
-      "heure_ringwalk_paris": "vers 05h00",
-      "diffuseur_origine": "DAZN PPV",
-      "diffuseur_france": "DAZN France",
-      "enjeu_principal": "Unification mondiale des poids mi-moyens (-66,7 kg) IBF & WBO",
-      "presentation": "Le champion invaincu Devin Haney remet ses ceintures en jeu dans un combat d'unification explosif face au redoutable gaucher Liam Paro. Une undercard majeure accompagne cette soirée exceptionnelle à San Francisco.",
-      "combats": [
-        {
-          "statut": "Main Event",
-          "combattant_a": "Devin Haney",
-          "palmares_a": "33-0-0, 15 KOs",
-          "taille_a": "1m75",
-          "combattant_b": "Liam Paro",
-          "palmares_b": "28-1-0, 16 KOs",
-          "taille_b": "1m74",
-          "categorie_kg": "-66,7 kg",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Combat d'unification pour les titres mondiaux IBF et WBO des mi-moyens entre deux techniciens hors pair."
-        },
-        {
-          "statut": "Co-Main Event",
-          "combattant_a": "Brian Norman Jr",
-          "palmares_a": "29-1-0, 23 KOs",
-          "taille_a": "1m73",
-          "combattant_b": "Abel Ramos",
-          "palmares_b": "29-6-3, 22 KOs",
-          "taille_b": "1m75",
-          "categorie_kg": "-66,7 kg",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Choc explosif chez les mi-moyens."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Jesus Ramos",
-          "palmares_a": "24-1-0, 19 KOs",
-          "taille_a": "1m78",
-          "combattant_b": "Francis Hogan",
-          "palmares_b": "22-0-0, 17 KOs",
-          "taille_b": "1m88",
-          "categorie_kg": "-72,6 kg",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Titre mondial WBC intérim en jeu."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Delante Johnson",
-          "palmares_a": "18-0-0, N/C",
-          "taille_a": "1m80",
-          "combattant_b": "Julio Luna Avila",
-          "palmares_b": "25-1-2, N/C",
-          "taille_b": "1m80",
-          "categorie_kg": "-66,7 kg",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat de préparation."
-        },
-        {
-          "statut": "Co-Main Event",
-          "combattant_a": "Anthony Cacace",
-          "palmares_a": "25-1-0, 9 KOs",
-          "taille_a": "1m78",
-          "combattant_b": "Nick Ball",
-          "palmares_b": "23-1-1, 13 KOs",
-          "taille_b": "1m65",
-          "categorie_kg": "Poids super-plumes (-59 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Défense de titre mondial WBA Super World pour Cacace face au style ultra-agressif de Nick Ball."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Paulo Aokuso",
-          "palmares_a": "13-0-0, N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Lawrence King",
-          "palmares_b": "20-1-0, N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids mi-lourds (-79,4 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Choc en mi-lourds."
-        }
-      ]
-    },
-    {
-      "nom_gala": "Cacace vs. Ball",
-      "promoteur": "Matchroom Boxing",
-      "date_iso": "2026-12-19",
-      "date_paris": "Samedi 19/12/2026",
-      "lieu": "The SSE Arena, Belfast, Royaume-Uni",
-      "url_officielle": "https://box.live/fights/cacace-vs-ball/",
-      "poster_url": "logos/matchroom.png",
-      "heure_debut_paris": "20h00",
-      "heure_ringwalk_paris": "vers 23h30",
-      "diffuseur_origine": "DAZN",
-      "diffuseur_france": "DAZN France",
-      "enjeu_principal": "Championnat du monde WBA Super des super-plumes (-59 kg)",
-      "presentation": "Anthony Cacace défend sa couronne mondiale WBA des super-plumes à domicile en Irlande face au valeureux Nick Ball. Une carte dense et relevée complète cet événement britannique.",
-      "combats": [
-        {
-          "statut": "Main Event",
-          "combattant_a": "Anthony Cacace",
-          "palmares_a": "25-1-0, 9 KOs",
-          "taille_a": "1m78",
-          "combattant_b": "Nick Ball",
-          "palmares_b": "23-1-1, 13 KOs",
-          "taille_b": "1m65",
-          "categorie_kg": "-59 kg",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Défense de titre mondial WBA des super-plumes."
-        },
-        {
-          "statut": "Co-Main Event",
-          "combattant_a": "Lewis Crocker",
-          "palmares_a": "22-1-0, N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Owen Cooper",
-          "palmares_b": "12-2-0, N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "-66,7 kg",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Duel explosif en sous-carte."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Adam Olaniyan",
-          "palmares_a": "5-0-0, N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Olexandr Streltsov",
-          "palmares_b": "4-0-0, N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Lourds",
-          "rounds": "6 rounds",
-          "enjeu_et_analyse": "Affrontement d'espoirs."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Steven Cairns",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Josh Blenkiron",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "-61,2 kg",
-          "rounds": "8 rounds",
-          "enjeu_et_analyse": "Combat de placement."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Henry Turner",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Tyrone McKenna",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "-63,5 kg",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Gros test pour Turner."
-        },
-        {
-          "statut": "Co-Main Event",
-          "combattant_a": "Lewis Crocker",
-          "palmares_a": "20-0-0",
-          "taille_a": "N/C",
-          "combattant_b": "Conah Walker",
-          "palmares_b": "13-3-1",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids welters (-66,7 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Derby britannique très attendu en sous-carte."
-        }
-      ]
-    },
-    {
-      "nom_gala": "Miller vs Yoka",
+      "nom_gala": "Miller vs. Yoka",
       "promoteur": "Matchroom Boxing",
       "date_iso": "2026-12-20",
       "date_paris": "Dimanche 20/12/2026",
-      "lieu": "The Grand Arena, Accra, Ghana",
+      "lieu": "StateHouse Forecourt, Accra, Ghana",
       "url_officielle": "https://www.matchroomboxing.com/events/miller-vs-yoka/",
       "poster_url": "logos/matchroom.png",
-      "heure_debut_paris": "15h00",
-      "heure_ringwalk_paris": "vers 23h00",
+      "heure_debut_paris": "19h00",
+      "heure_ringwalk_paris": "vers 22h30",
       "diffuseur_origine": "DAZN",
-      "diffuseur_france": "DAZN",
-      "enjeu_principal": "Choc explosif chez les poids lourds entre le redoutable Jarrell Miller et l'olympien français Tony Yoka.",
-      "presentation": "Matchroom Boxing pose ses valises au Ghana pour un événement marquant chez les poids lourds. En tête d'affiche, l'Américain Jarrell Miller affronte le Français Tony Yoka dans un combat crucial pour s'imposer dans la hiérarchie mondiale.",
+      "diffuseur_france": "DAZN France",
+      "enjeu_principal": "Choc des poids lourds internationaux",
+      "presentation": "Jarrell Miller affronte le Français Tony Yoka à Accra dans un combat crucial pour se relancer dans la division reine des poids lourds. Une sous-carte riche en talents complète l'événement en terres ghanéennes.",
       "combats": [
         {
           "statut": "Main Event",
@@ -201,57 +23,57 @@
           "combattant_b": "Tony Yoka",
           "palmares_b": "16-3-0, 12 KOs",
           "taille_b": "2m01",
-          "categorie_kg": "Poids lourds",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Combat au sommet chez les lourds où Miller cherchera à dicter un rythme étouffant face à l'allonge et la technique de Yoka."
+          "categorie_kg": "Poids lourds (+90,7 kg)",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Combat de relance explosif entre deux poids lourds aux styles contrastés."
         },
         {
           "statut": "Co-Main Event",
-          "combattant_a": "Theophilous Allotey",
+          "combattant_a": "Theo Allotey",
           "palmares_a": "15-0-0, 11 KOs",
           "taille_a": "1m60",
           "combattant_b": "Charlie Edwards",
           "palmares_b": "21-3-0, 7 KOs",
           "taille_b": "1m68",
-          "categorie_kg": "Super-mouches (-52,2 kg)",
-          "rounds": "12 rounds",
-          "enjeu_et_analyse": "Duel stratégique chez les super-mouches entre l'invaincu Allotey et l'expérimenté ex-champion Edwards."
+          "categorie_kg": "Poids mouches (-50,8 kg)",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Duel stratégique chez les légers."
         },
         {
-          "statut": "Carte principale",
+          "statut": "Undercard",
           "combattant_a": "Samuel Takyi",
           "palmares_a": "9-0-0, 9 KOs",
           "taille_a": "N/C",
           "combattant_b": "Reece Bellotti",
           "palmares_b": "20-8-0, 15 KOs",
           "taille_b": "1m70",
-          "categorie_kg": "Poids légers (-61,2 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Choc test entre puissance pure et expérience."
+          "categorie_kg": "Poids plumes (-57,2 kg)",
+          "rounds": "8 rounds",
+          "enjeu_et_analyse": "Test important."
         },
         {
-          "statut": "Prelims",
+          "statut": "Undercard",
           "combattant_a": "Jonathan Tetteh",
           "palmares_a": "12-11-0, 11 KOs",
           "taille_a": "N/C",
           "combattant_b": "Elvis Ahorgah",
           "palmares_b": "15-4-0, 13 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "Poids lourds",
-          "rounds": "8 rounds",
+          "categorie_kg": "Poids lourds (+90,7 kg)",
+          "rounds": "6 rounds",
           "enjeu_et_analyse": "Affrontement local."
         },
         {
-          "statut": "Prelims",
+          "statut": "Undercard",
           "combattant_a": "Odel Kamara",
           "palmares_a": "2-0-0, 1 KO",
           "taille_a": "N/C",
           "combattant_b": "Divine Omojor",
           "palmares_b": "1-0-0, 1 KO",
           "taille_b": "N/C",
-          "categorie_kg": "Poids moyens",
+          "categorie_kg": "Poids moyens (-72,6 kg)",
           "rounds": "4 rounds",
-          "enjeu_et_analyse": "Jeunes talents en développement."
+          "enjeu_et_analyse": "Combat d'ouverture."
         },
         {
           "statut": "Undercard",
@@ -383,35 +205,6 @@
   ],
   "boxe-japon": [
     {
-      "nom_gala": "Dynamic Glove: Ren Kobayashi vs. Kenshin Takaoka",
-      "promoteur": "Teiken Promotions",
-      "date_iso": "2026-12-19",
-      "date_paris": "Samedi 19/12/2026",
-      "lieu": "Korakuen Hall, Tokyo, Japon",
-      "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/teiken.svg",
-      "heure_debut_paris": "09h00",
-      "heure_ringwalk_paris": "vers 12h00",
-      "diffuseur_origine": "Prime Video",
-      "diffuseur_france": "Aucun",
-      "enjeu_principal": "Tournoi All-Japan Rookie King - Super-coqs (-55,3 kg)",
-      "presentation": "Le Korakuen Hall accueille la finale du tournoi des nouveaux rois du Japon. Ce combat met en vedette les espoirs Ren Kobayashi et Kenshin Takaoka.",
-      "combats": [
-        {
-          "statut": "Main Event",
-          "combattant_a": "Ren Kobayashi",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Kenshin Takaoka",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Super-coqs (-55,3 kg)",
-          "rounds": "5 rounds",
-          "enjeu_et_analyse": "Finale du tournoi Rookie King. Duel entre deux espoirs invaincus pour le titre de meilleur débutant."
-        }
-      ]
-    },
-    {
       "nom_gala": "Nihon Welterweight Title Match: Kazuki Kyohara vs. Yuki Nonaka",
       "promoteur": "JBC / Korakuen Hall",
       "date_iso": "2026-12-20",
@@ -441,31 +234,31 @@
       ]
     },
     {
-      "nom_gala": "Phoenix Battle / Nihon Youth Flyweight Title: Fumifumi Shibata vs. Takahiko Kobayashi",
-      "promoteur": "Ohashi Promotions",
+      "nom_gala": "Shibata vs. Kobayashi",
+      "promoteur": "JBC / Korakuen Hall",
       "date_iso": "2026-12-23",
       "date_paris": "Mercredi 23/12/2026",
-      "lieu": "Osaka-shi Sangyo Shinko Center, Osaka, Japon",
+      "lieu": "Sakai City Industrial Promotion Center, Osaka, Japon",
       "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/ohashi.png",
-      "heure_debut_paris": "10h00",
+      "poster_url": "logos/boxe-japon.svg",
+      "heure_debut_paris": "09h00",
       "heure_ringwalk_paris": "vers 12h00",
-      "diffuseur_origine": "Lemino",
-      "diffuseur_france": "N/C",
-      "enjeu_principal": "Titre Jeune du Japon des poids mouches (-50,8 kg)",
-      "presentation": "Réunion organisée à Osaka mettant en vedette des espoirs de la scène nippone pour le titre national youth des poids mouches.",
+      "diffuseur_origine": "N/C",
+      "diffuseur_france": "Aucun",
+      "enjeu_principal": "Titre Japonais Youth des poids mouches",
+      "presentation": "Soirée de boxe professionnelle organisée à Osaka mettant en vedette des espoirs locaux. Le combat principal oppose Shibata à Kobayashi pour le titre national Youth.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Fumifumi Shibata",
+          "combattant_a": "Takahumi Shibata",
           "palmares_a": "N/C",
           "taille_a": "N/C",
           "combattant_b": "Takahiko Kobayashi",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Mouches (-50,8 kg)",
+          "categorie_kg": "Poids mouches (-50,8 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Confrontation explosive pour le titre de champion du Japon youth des poids mouches."
+          "enjeu_et_analyse": "Combat pour le titre national Youth des poids mouches."
         },
         {
           "statut": "Co-Main Event",
@@ -477,7 +270,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids super-mouches (-52,2 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Choc explosif en super-mouches."
+          "enjeu_et_analyse": "Duel pour le titre mondial WBO féminin."
         }
       ]
     },
@@ -511,31 +304,31 @@
       ]
     },
     {
-      "nom_gala": "Nihon Super Flyweight Title Match: Mizuki Hotta vs. Stefania Silva",
-      "promoteur": "JBC / Korakuen Hall",
+      "nom_gala": "Hiruta vs. Silva",
+      "promoteur": "Ohashi Promotions",
       "date_iso": "2026-12-25",
       "date_paris": "Vendredi 25/12/2026",
-      "lieu": "Japon",
+      "lieu": "Korakuen Hall, Tokyo, Japon",
       "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/boxe-japon.svg",
+      "poster_url": "logos/ohashi.png",
       "heure_debut_paris": "10h00",
-      "heure_ringwalk_paris": "vers 12h00",
-      "diffuseur_origine": "Boxmob / JBC",
-      "diffuseur_france": "N/C",
-      "enjeu_principal": "Titre du Japon des super-mouches (-52,2 kg)",
-      "presentation": "Gala de fin d'année au Japon mettant en lumière un championnat national très disputé.",
+      "heure_ringwalk_paris": "vers 13h00",
+      "diffuseur_origine": "Lemino",
+      "diffuseur_france": "Aucun",
+      "enjeu_principal": "Titre Japonais des poids super-mouches",
+      "presentation": "Gala organisé par le prestigieux Ohashi Gym au Korakuen Hall. Mizuki Hiruta défend son titre national face à Stephanie Silva.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Mizuki Hotta",
+          "combattant_a": "Mizuki Hiruta",
           "palmares_a": "N/C",
           "taille_a": "N/C",
-          "combattant_b": "Stefania Silva",
+          "combattant_b": "Stephanie Silva",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Super-mouches (-52,2 kg)",
+          "categorie_kg": "Poids super-mouches (-52,2 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Affrontement technique pour la ceinture nationale des super-mouches."
+          "enjeu_et_analyse": "Défense de titre national japonais."
         }
       ]
     }
