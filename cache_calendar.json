@@ -1,131 +1,6 @@
 {
   "boxe-monde": [
     {
-      "nom_gala": "Miller vs. Yoka",
-      "promoteur": "Matchroom Boxing",
-      "date_iso": "2026-12-20",
-      "date_paris": "Dimanche 20/12/2026",
-      "lieu": "StateHouse Forecourt, Accra, Ghana",
-      "url_officielle": "https://www.matchroomboxing.com/events/miller-vs-yoka/",
-      "poster_url": "logos/matchroom.png",
-      "heure_debut_paris": "19h00",
-      "heure_ringwalk_paris": "vers 22h30",
-      "diffuseur_origine": "DAZN",
-      "diffuseur_france": "DAZN France",
-      "enjeu_principal": "Choc des poids lourds internationaux",
-      "presentation": "Jarrell Miller affronte le Français Tony Yoka à Accra dans un combat crucial pour se relancer dans la division reine des poids lourds. Une sous-carte riche en talents complète l'événement en terres ghanéennes.",
-      "combats": [
-        {
-          "statut": "Main Event",
-          "combattant_a": "Jarrell Miller",
-          "palmares_a": "28-1-2, 22 KOs",
-          "taille_a": "1m93",
-          "combattant_b": "Tony Yoka",
-          "palmares_b": "16-3-0, 12 KOs",
-          "taille_b": "2m01",
-          "categorie_kg": "Poids lourds (+90,7 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat de relance explosif entre deux poids lourds aux styles contrastés."
-        },
-        {
-          "statut": "Co-Main Event",
-          "combattant_a": "Theo Allotey",
-          "palmares_a": "15-0-0, 11 KOs",
-          "taille_a": "1m60",
-          "combattant_b": "Charlie Edwards",
-          "palmares_b": "21-3-0, 7 KOs",
-          "taille_b": "1m68",
-          "categorie_kg": "Poids mouches (-50,8 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Duel stratégique chez les légers."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Samuel Takyi",
-          "palmares_a": "9-0-0, 9 KOs",
-          "taille_a": "N/C",
-          "combattant_b": "Reece Bellotti",
-          "palmares_b": "20-8-0, 15 KOs",
-          "taille_b": "1m70",
-          "categorie_kg": "Poids plumes (-57,2 kg)",
-          "rounds": "8 rounds",
-          "enjeu_et_analyse": "Test important."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Jonathan Tetteh",
-          "palmares_a": "12-11-0, 11 KOs",
-          "taille_a": "N/C",
-          "combattant_b": "Elvis Ahorgah",
-          "palmares_b": "15-4-0, 13 KOs",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids lourds (+90,7 kg)",
-          "rounds": "6 rounds",
-          "enjeu_et_analyse": "Affrontement local."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Odel Kamara",
-          "palmares_a": "2-0-0, 1 KO",
-          "taille_a": "N/C",
-          "combattant_b": "Divine Omojor",
-          "palmares_b": "1-0-0, 1 KO",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids moyens (-72,6 kg)",
-          "rounds": "4 rounds",
-          "enjeu_et_analyse": "Combat d'ouverture."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Odel Kamara",
-          "palmares_a": "2-0-0, 1 KOs",
-          "taille_a": "N/C",
-          "combattant_b": "N/C N/C",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids moyens (-72,6 kg)",
-          "rounds": "6 rounds",
-          "enjeu_et_analyse": "Gros prospect."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Divine Omojor",
-          "palmares_a": "1-0-0, 1 KOs",
-          "taille_a": "N/C",
-          "combattant_b": "N/C N/C",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids welters (-66,7 kg)",
-          "rounds": "4 rounds",
-          "enjeu_et_analyse": "Combat d'ouverture."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Odel Kamara",
-          "palmares_a": "2-0-0, 1 KO",
-          "taille_a": "N/C",
-          "combattant_b": "Patrik Matejcek",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids moyens (-72,6 kg)",
-          "rounds": "4 rounds",
-          "enjeu_et_analyse": "Jeune espoir en progression."
-        },
-        {
-          "statut": "Undercard",
-          "combattant_a": "Divine Omojor",
-          "palmares_a": "1-0-0, 1 KO",
-          "taille_a": "N/C",
-          "combattant_b": "W",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids lourds (+90,7 kg)",
-          "rounds": "4 rounds",
-          "enjeu_et_analyse": "Combat de pros débutants."
-        }
-      ]
-    },
-    {
       "nom_gala": "Paul vs Doumbe",
       "promoteur": "MF Pro",
       "date_iso": "2026-12-24",
@@ -205,52 +80,23 @@
   ],
   "boxe-japon": [
     {
-      "nom_gala": "Nihon Welterweight Title Match: Kazuki Kyohara vs. Yuki Nonaka",
-      "promoteur": "JBC / Korakuen Hall",
-      "date_iso": "2026-12-20",
-      "date_paris": "Dimanche 20/12/2026",
-      "lieu": "Japon",
-      "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/boxe-japon.svg",
-      "heure_debut_paris": "10h00",
-      "heure_ringwalk_paris": "vers 12h00",
-      "diffuseur_origine": "Boxmob / JBC",
-      "diffuseur_france": "N/C",
-      "enjeu_principal": "Titre du Japon des poids welters (-66,7 kg)",
-      "presentation": "Un championnat national très attendu au Japon opposant Kazuki Kyohara à l'expérimenté Yuki Nonaka pour la ceinture des poids welters.",
-      "combats": [
-        {
-          "statut": "Main Event",
-          "combattant_a": "Kazuki Kyohara",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Yuki Nonaka",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Welters (-66,7 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat pour le titre national des welters entre un boxeur en ascension et un vétéran redoutable."
-        }
-      ]
-    },
-    {
-      "nom_gala": "Shibata vs. Kobayashi",
-      "promoteur": "JBC / Korakuen Hall",
+      "nom_gala": "Phoenix Battle 125: Shibata vs. Kobayashi",
+      "promoteur": "Ohashi Promotions",
       "date_iso": "2026-12-23",
       "date_paris": "Mercredi 23/12/2026",
       "lieu": "Sakai City Industrial Promotion Center, Osaka, Japon",
       "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/boxe-japon.svg",
-      "heure_debut_paris": "09h00",
-      "heure_ringwalk_paris": "vers 12h00",
-      "diffuseur_origine": "N/C",
+      "poster_url": "logos/ohashi.png",
+      "heure_debut_paris": "10h00",
+      "heure_ringwalk_paris": "vers 13h00",
+      "diffuseur_origine": "Lemino",
       "diffuseur_france": "Aucun",
-      "enjeu_principal": "Titre Japonais Youth des poids mouches",
-      "presentation": "Soirée de boxe professionnelle organisée à Osaka mettant en vedette des espoirs locaux. Le combat principal oppose Shibata à Kobayashi pour le titre national Youth.",
+      "enjeu_principal": "Titre Jeune Japonais des poids mouches",
+      "presentation": "Gala organisé par le Ohashi Gym mettant en avant des espoirs locaux. Le combat principal oppose Shibata à Kobayashi pour le titre national jeune.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Takahumi Shibata",
+          "combattant_a": "Takafumi Shibata",
           "palmares_a": "N/C",
           "taille_a": "N/C",
           "combattant_b": "Takahiko Kobayashi",
@@ -258,7 +104,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids mouches (-50,8 kg)",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Combat pour le titre national Youth des poids mouches."
+          "enjeu_et_analyse": "Combat pour le titre Jeune Japonais des poids mouches."
         },
         {
           "statut": "Co-Main Event",
@@ -304,7 +150,7 @@
       ]
     },
     {
-      "nom_gala": "Hiruta vs. Silva",
+      "nom_gala": "Phoenix Battle 126: Hiruta vs. Silva",
       "promoteur": "Ohashi Promotions",
       "date_iso": "2026-12-25",
       "date_paris": "Vendredi 25/12/2026",
@@ -316,7 +162,7 @@
       "diffuseur_origine": "Lemino",
       "diffuseur_france": "Aucun",
       "enjeu_principal": "Titre Japonais des poids super-mouches",
-      "presentation": "Gala organisé par le prestigieux Ohashi Gym au Korakuen Hall. Mizuki Hiruta défend son titre national face à Stephanie Silva.",
+      "presentation": "Soirée de boxe organisée au Korakuen Hall. Mizuki Hiruta défend son titre national face à Stephanie Silva.",
       "combats": [
         {
           "statut": "Main Event",
@@ -328,7 +174,36 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids super-mouches (-52,2 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Défense de titre national japonais."
+          "enjeu_et_analyse": "Défense du titre national japonais féminin."
+        }
+      ]
+    },
+    {
+      "nom_gala": "JBC Championship Boxing: Yoshida vs. Watanabe",
+      "promoteur": "JBC / Korakuen Hall",
+      "date_iso": "2026-12-29",
+      "date_paris": "Mardi 29/12/2026",
+      "lieu": "Korakuen Hall, Tokyo, Japon",
+      "url_officielle": "https://boxmob.jp/sp/schedule/",
+      "poster_url": "logos/boxe-japon.svg",
+      "heure_debut_paris": "10h00",
+      "heure_ringwalk_paris": "vers 13h00",
+      "diffuseur_origine": "JBC",
+      "diffuseur_france": "Aucun",
+      "enjeu_principal": "Éliminatoire mondiale WBC poids mi-mouches",
+      "presentation": "Combat éliminatoire crucial pour le classement mondial WBC. Le vainqueur se rapprochera d'une chance pour le titre mondial.",
+      "combats": [
+        {
+          "statut": "Main Event",
+          "combattant_a": "Kyotaro Yoshida",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Hideyuki Watanabe",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids mi-mouches (-49,0 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Éliminatoire pour le titre mondial WBC."
         }
       ]
     }
