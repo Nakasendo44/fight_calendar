@@ -1,19 +1,19 @@
 {
   "boxe-monde": [
     {
-      "nom_gala": "Paul vs Doumbe",
-      "promoteur": "MF Pro",
+      "nom_gala": "Jake Paul vs. Cedric Doumbe",
+      "promoteur": "MVP",
       "date_iso": "2026-12-24",
       "date_paris": "Jeudi 24/12/2026",
-      "lieu": "Coca-Cola Arena, Dubai, Émirats Arabes Unis",
+      "lieu": "Coca-Cola Arena, Dubaï, Émirats arabes unis",
       "url_officielle": "https://box.live/fights/paul-vs-doumbe/",
-      "poster_url": "logos/misfists.png",
+      "poster_url": "logos/dazn.png",
       "heure_debut_paris": "20h00",
       "heure_ringwalk_paris": "vers 23h00",
       "diffuseur_origine": "DAZN PPV",
-      "diffuseur_france": "DAZN PPV",
-      "enjeu_principal": "Gala événement de Noël à Dubaï avec Jake Paul face au champion de kickboxing Cédric Doumbé, accompagné de championnats du monde féminins.",
-      "presentation": "Most Valuable Promotions frappe fort pour le réveillon de Noël avec une carte XXL à Dubaï mêlant show médiatique et combats de premier plan, incluant de multiples championnats du monde féminins.",
+      "diffuseur_france": "DAZN",
+      "enjeu_principal": "Combat poids lourds-légers (Cruiserweight)",
+      "presentation": "Jake Paul affronte le champion de kickboxing Cedric Doumbe dans un duel très attendu à Dubaï. La carte propose également plusieurs combats de championnat féminins de haut niveau.",
       "combats": [
         {
           "statut": "Main Event",
@@ -21,11 +21,11 @@
           "palmares_a": "12-2-0, 7 KOs",
           "taille_a": "1m85",
           "combattant_b": "Cedric Doumbe",
-          "palmares_b": "1-0-0, 0 KO",
+          "palmares_b": "1-0-0, 0 KOs",
           "taille_b": "1m77",
-          "categorie_kg": "Poids lourds-légers (-90,7 kg)",
+          "categorie_kg": "-90,7 kg",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Affrontement médiatique très attendu entre la star des rings Jake Paul et l'ancien champion de kickboxing Cédric Doumbé."
+          "enjeu_et_analyse": "Paul cherche à rebondir après sa défaite contre Joshua, tandis que Doumbe teste ses compétences en boxe anglaise."
         },
         {
           "statut": "Co-Main Event",
@@ -35,45 +35,45 @@
           "combattant_b": "Mikaela Mayer",
           "palmares_b": "22-3-0, 5 KOs",
           "taille_b": "1m75",
-          "categorie_kg": "Poids super-welters (-69,8 kg)",
+          "categorie_kg": "-69,8 kg",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Revanche explosive entre deux immenses championnes pour asseoir leur suprématie."
+          "enjeu_et_analyse": "Revanche très attendue entre deux des meilleures boxeuses mondiales."
         },
         {
-          "statut": "Carte principale",
+          "statut": "Undercard",
           "combattant_a": "Alistair Overeem",
-          "palmares_a": "0-0-0, 0 KO",
+          "palmares_a": "0-0-0",
           "taille_a": "1m93",
           "combattant_b": "Errol Zimmerman",
-          "palmares_b": "0-0-0, 0 KO",
+          "palmares_b": "0-0-0",
           "taille_b": "1m91",
           "categorie_kg": "Poids lourds",
           "rounds": "6 rounds",
-          "enjeu_et_analyse": "Choc de vétérans des sports de combat."
+          "enjeu_et_analyse": "Duel de vétérans du kickboxing en boxe anglaise."
         },
         {
-          "statut": "Carte principale",
+          "statut": "Undercard",
           "combattant_a": "Yokasta Valle",
           "palmares_a": "34-4-0, 10 KOs",
-          "taille_a": "N/C",
+          "taille_a": "1m63",
           "combattant_b": "Brook Sibrian",
-          "palmares_b": "10-3-0, 0 KO",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids pailles",
+          "palmares_b": "10-3-0, 4 KOs",
+          "taille_b": "1m55",
+          "categorie_kg": "-47,6 kg",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat de classement mondial."
+          "enjeu_et_analyse": "Valle cherche à dominer la catégorie des poids pailles."
         },
         {
-          "statut": "Prelims",
+          "statut": "Undercard",
           "combattant_a": "Skye Nicolson",
-          "palmares_a": "17-1-0, 7 KOs",
-          "taille_a": "N/C",
+          "palmares_a": "17-1-0, 3 KOs",
+          "taille_a": "1m66",
           "combattant_b": "Narymane Benloucif Berche",
-          "palmares_b": "7-2-0, 0 KO",
+          "palmares_b": "7-2-0, 1 KO",
           "taille_b": "N/C",
-          "categorie_kg": "Poids plumes",
+          "categorie_kg": "-55,3 kg",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Démonstration technique."
+          "enjeu_et_analyse": "Nicolson défend son statut de favorite face à Berche."
         }
       ]
     }
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "nom_gala": "Phoenix Battle 126: Hiruta vs. Silva",
+      "nom_gala": "Mizuki Hiruta vs. Stephanie Silva",
       "promoteur": "Ohashi Promotions",
       "date_iso": "2026-12-25",
       "date_paris": "Vendredi 25/12/2026",
@@ -161,8 +161,8 @@
       "heure_ringwalk_paris": "vers 13h00",
       "diffuseur_origine": "Lemino",
       "diffuseur_france": "Aucun",
-      "enjeu_principal": "Titre Japonais des poids super-mouches",
-      "presentation": "Soirée de boxe organisée au Korakuen Hall. Mizuki Hiruta défend son titre national face à Stephanie Silva.",
+      "enjeu_principal": "Titre de championne du Japon des poids super-mouches",
+      "presentation": "La championne Mizuki Hiruta défend son titre national contre la challengeuse Stephanie Silva dans une affiche phare au Korakuen Hall. Ce combat est crucial pour le classement mondial de la catégorie des super-mouches.",
       "combats": [
         {
           "statut": "Main Event",
@@ -172,26 +172,26 @@
           "combattant_b": "Stephanie Silva",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Poids super-mouches (-52,2 kg)",
+          "categorie_kg": "Super-mouches (-52,16 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Défense du titre national japonais féminin."
+          "enjeu_et_analyse": "Titre national en jeu. Hiruta cherche à confirmer sa domination technique face à une Silva déterminée."
         }
       ]
     },
     {
-      "nom_gala": "JBC Championship Boxing: Yoshida vs. Watanabe",
-      "promoteur": "JBC / Korakuen Hall",
+      "nom_gala": "Kyotaro Yoshida vs. Hideyuki Watanabe",
+      "promoteur": "Teiken Promotions",
       "date_iso": "2026-12-29",
       "date_paris": "Mardi 29/12/2026",
       "lieu": "Korakuen Hall, Tokyo, Japon",
       "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/boxe-japon.svg",
+      "poster_url": "logos/teiken.svg",
       "heure_debut_paris": "10h00",
       "heure_ringwalk_paris": "vers 13h00",
-      "diffuseur_origine": "JBC",
+      "diffuseur_origine": "Prime Video Boxing",
       "diffuseur_france": "Aucun",
-      "enjeu_principal": "Éliminatoire mondiale WBC poids mi-mouches",
-      "presentation": "Combat éliminatoire crucial pour le classement mondial WBC. Le vainqueur se rapprochera d'une chance pour le titre mondial.",
+      "enjeu_principal": "Combat éliminatoire pour le titre mondial WBC des poids mi-mouches",
+      "presentation": "Un duel décisif pour l'avenir de la division des mi-mouches. Le vainqueur obtiendra le statut de challenger officiel pour la ceinture mondiale WBC.",
       "combats": [
         {
           "statut": "Main Event",
@@ -201,9 +201,9 @@
           "combattant_b": "Hideyuki Watanabe",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Poids mi-mouches (-49,0 kg)",
+          "categorie_kg": "Mi-mouches (-48,99 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "Éliminatoire pour le titre mondial WBC."
+          "enjeu_et_analyse": "Éliminatoire mondiale WBC. Un choc tactique entre deux boxeurs visant le sommet."
         }
       ]
     }
