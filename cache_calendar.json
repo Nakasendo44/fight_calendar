@@ -2,18 +2,18 @@
   "boxe-monde": [
     {
       "nom_gala": "Jake Paul vs. Cedric Doumbe",
-      "promoteur": "MVP",
+      "promoteur": "The Ring / Riyadh Season",
       "date_iso": "2026-12-24",
       "date_paris": "Jeudi 24/12/2026",
-      "lieu": "Coca-Cola Arena, Dubaï, Émirats arabes unis",
+      "lieu": "Coca-Cola Arena, Dubai, United Arab Emirates",
       "url_officielle": "https://box.live/fights/paul-vs-doumbe/",
-      "poster_url": "logos/dazn.png",
-      "heure_debut_paris": "20h00",
-      "heure_ringwalk_paris": "vers 23h00",
+      "poster_url": "logos/thering.png",
+      "heure_debut_paris": "19h00",
+      "heure_ringwalk_paris": "vers 22h00",
       "diffuseur_origine": "DAZN PPV",
-      "diffuseur_france": "DAZN",
-      "enjeu_principal": "Combat poids lourds-légers (Cruiserweight)",
-      "presentation": "Jake Paul affronte le champion de kickboxing Cedric Doumbe dans un duel très attendu à Dubaï. La carte propose également plusieurs combats de championnat féminins de haut niveau.",
+      "diffuseur_france": "DAZN France PPV",
+      "enjeu_principal": "Choc de vedettes en catégorie des poids lourds-légers (-90,7 kg)",
+      "presentation": "Le youtubeur et boxeur américain Jake Paul affronte l'ancien champion de kickboxing et combattant MMA français Cédric Doumbé lors d'un gala événement organisé à Dubaï la veille de Noël. Cette grande soirée comprend également un championnat explosif en co-main event.",
       "combats": [
         {
           "statut": "Main Event",
@@ -25,7 +25,7 @@
           "taille_b": "1m77",
           "categorie_kg": "-90,7 kg",
           "rounds": "8 rounds",
-          "enjeu_et_analyse": "Paul cherche à rebondir après sa défaite contre Joshua, tandis que Doumbe teste ses compétences en boxe anglaise."
+          "enjeu_et_analyse": "Combat de cruiserweights très attendu entre la puissance médiatique de Jake Paul et la précision chirurgicale de Cédric Doumbé."
         },
         {
           "statut": "Co-Main Event",
@@ -37,19 +37,19 @@
           "taille_b": "1m75",
           "categorie_kg": "-69,8 kg",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Revanche très attendue entre deux des meilleures boxeuses mondiales."
+          "enjeu_et_analyse": "Revanche au sommet chez les super-welters entre deux des meilleures boxeuses de la planète pour clore leur rivalité."
         },
         {
           "statut": "Undercard",
           "combattant_a": "Alistair Overeem",
-          "palmares_a": "0-0-0",
+          "palmares_a": "0-0-0, 0 KOs",
           "taille_a": "1m93",
           "combattant_b": "Errol Zimmerman",
-          "palmares_b": "0-0-0",
+          "palmares_b": "0-0-0, 0 KOs",
           "taille_b": "1m91",
-          "categorie_kg": "Poids lourds",
+          "categorie_kg": "Lourds",
           "rounds": "6 rounds",
-          "enjeu_et_analyse": "Duel de vétérans du kickboxing en boxe anglaise."
+          "enjeu_et_analyse": "Débuts en boxe anglaise."
         },
         {
           "statut": "Undercard",
@@ -57,23 +57,100 @@
           "palmares_a": "34-4-0, 10 KOs",
           "taille_a": "1m63",
           "combattant_b": "Brook Sibrian",
-          "palmares_b": "10-3-0, 4 KOs",
+          "palmares_b": "10-3-0, 0 KOs",
           "taille_b": "1m55",
-          "categorie_kg": "-47,6 kg",
+          "categorie_kg": "-50,8 kg",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Valle cherche à dominer la catégorie des poids pailles."
+          "enjeu_et_analyse": "Duel féminin international."
         },
         {
           "statut": "Undercard",
           "combattant_a": "Skye Nicolson",
-          "palmares_a": "17-1-0, 3 KOs",
+          "palmares_a": "17-1-0, 7 KOs",
           "taille_a": "1m66",
           "combattant_b": "Narymane Benloucif Berche",
-          "palmares_b": "7-2-0, 1 KO",
+          "palmares_b": "7-2-0, 0 KOs",
           "taille_b": "N/C",
-          "categorie_kg": "-55,3 kg",
+          "categorie_kg": "Poids plumes",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Nicolson défend son statut de favorite face à Berche."
+          "enjeu_et_analyse": "Combat de placement."
+        }
+      ]
+    },
+    {
+      "nom_gala": "Daiya Kira vs. Jean Carlos Vargas",
+      "promoteur": "U-NEXT Boxing",
+      "date_iso": "2026-12-31",
+      "date_paris": "Jeudi 31/12/2026",
+      "lieu": "Ebara Wave Arena Ota, Ota-Ku, Japan",
+      "url_officielle": "https://box.live/fights/kira-vs-vargas/",
+      "poster_url": "logos/boxe-monde.svg",
+      "heure_debut_paris": "08h00",
+      "heure_ringwalk_paris": "vers 11h00",
+      "diffuseur_origine": "U-NEXT",
+      "diffuseur_france": "N/C",
+      "enjeu_principal": "Combat international en catégorie des poids mouches (-50,8 kg)",
+      "presentation": "Gala traditionnel de fin d'année au Japon avec le jeune invaincu Daiya Kira face au redoutable visiteur Jean Carlos Vargas lors du réveillon.",
+      "combats": [
+        {
+          "statut": "Main Event",
+          "combattant_a": "Daiya Kira",
+          "palmares_a": "5-0-0, 4 KOs",
+          "taille_a": "1m63",
+          "combattant_b": "Jean Carlos Vargas",
+          "palmares_b": "22-0-0, 16 KOs",
+          "taille_b": "1m58",
+          "categorie_kg": "-50,8 kg",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Affrontement de styles chez les poids mouches entre l'invaincu local Kira et le puncheur Vargas."
+        },
+        {
+          "statut": "Co-Main Event",
+          "combattant_a": "Kazuto Ioka",
+          "palmares_a": "32-5-1, 16 KOs",
+          "taille_a": "N/C",
+          "combattant_b": "Reymart Gaballo",
+          "palmares_b": "31-2-0, 24 KOs",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids coqs",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Gros test pour Ioka face à Gaballo."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Yuga Ozaki",
+          "palmares_a": "10-0-1, 5 KOs",
+          "taille_a": "N/C",
+          "combattant_b": "Arvin Magramo",
+          "palmares_b": "22-2-1, 14 KOs",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids mi-mouches",
+          "rounds": "8 rounds",
+          "enjeu_et_analyse": "Duel asiatique."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Yukinori Oguni",
+          "palmares_a": "24-5-3, 9 KOs",
+          "taille_a": "N/C",
+          "combattant_b": "Alex Santisima Jr",
+          "palmares_b": "14-2-0, 4 KOs",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids coqs",
+          "rounds": "8 rounds",
+          "enjeu_et_analyse": "Choc de vétérans."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Daigo Higa",
+          "palmares_a": "21-4-3, 19 KOs",
+          "taille_a": "N/C",
+          "combattant_b": "Yonnaiquer Rondon",
+          "palmares_b": "25-6-1, 16 KOs",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids mouches",
+          "rounds": "8 rounds",
+          "enjeu_et_analyse": "Puissance japonaise."
         }
       ]
     }
@@ -150,66 +227,233 @@
       ]
     },
     {
-      "nom_gala": "Mizuki Hiruta vs. Stephanie Silva",
-      "promoteur": "Ohashi Promotions",
+      "nom_gala": "Mizuki Hotta vs. Stephanie Silva",
+      "promoteur": "JBC / Korakuen Hall",
       "date_iso": "2026-12-25",
       "date_paris": "Vendredi 25/12/2026",
       "lieu": "Korakuen Hall, Tokyo, Japon",
       "url_officielle": "https://boxmob.jp/sp/schedule/",
       "poster_url": "logos/ohashi.png",
-      "heure_debut_paris": "10h00",
+      "heure_debut_paris": "11h00",
       "heure_ringwalk_paris": "vers 13h00",
       "diffuseur_origine": "Lemino",
-      "diffuseur_france": "Aucun",
-      "enjeu_principal": "Titre de championne du Japon des poids super-mouches",
-      "presentation": "La championne Mizuki Hiruta défend son titre national contre la challengeuse Stephanie Silva dans une affiche phare au Korakuen Hall. Ce combat est crucial pour le classement mondial de la catégorie des super-mouches.",
+      "diffuseur_france": "N/C",
+      "enjeu_principal": "Titre Japonais Super-Mouche (-52,1 kg)",
+      "presentation": "Championnat national féminin des poids super-mouches au Japon se déroulant le jour de Noël.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Mizuki Hiruta",
+          "combattant_a": "Mizuki Hotta",
           "palmares_a": "N/C",
           "taille_a": "N/C",
           "combattant_b": "Stephanie Silva",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Super-mouches (-52,16 kg)",
+          "categorie_kg": "Super-mouches (-52,1 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Titre national en jeu. Hiruta cherche à confirmer sa domination technique face à une Silva déterminée."
+          "enjeu_et_analyse": "Titre national en jeu pour Mizuki Hotta face à l'expérimentée Stephanie Silva."
         }
       ]
     },
     {
-      "nom_gala": "Kyotaro Yoshida vs. Hideyuki Watanabe",
-      "promoteur": "Teiken Promotions",
+      "nom_gala": "Kotaro Yoshida vs. Hideyuki Watanabe",
+      "promoteur": "JBC / Korakuen Hall",
       "date_iso": "2026-12-29",
       "date_paris": "Mardi 29/12/2026",
       "lieu": "Korakuen Hall, Tokyo, Japon",
       "url_officielle": "https://boxmob.jp/sp/schedule/",
-      "poster_url": "logos/teiken.svg",
-      "heure_debut_paris": "10h00",
+      "poster_url": "logos/unext.png",
+      "heure_debut_paris": "11h00",
       "heure_ringwalk_paris": "vers 13h00",
-      "diffuseur_origine": "Prime Video Boxing",
-      "diffuseur_france": "Aucun",
-      "enjeu_principal": "Combat éliminatoire pour le titre mondial WBC des poids mi-mouches",
-      "presentation": "Un duel décisif pour l'avenir de la division des mi-mouches. Le vainqueur obtiendra le statut de challenger officiel pour la ceinture mondiale WBC.",
+      "diffuseur_origine": "U-NEXT",
+      "diffuseur_france": "N/C",
+      "enjeu_principal": "Match de élimination IBF mondiale des poids coqs (-53,5 kg)",
+      "presentation": "Combat éliminatoire crucial pour le classement mondial IBF de la catégorie des poids coqs.",
       "combats": [
         {
           "statut": "Main Event",
-          "combattant_a": "Kyotaro Yoshida",
+          "combattant_a": "Kotaro Yoshida",
           "palmares_a": "N/C",
           "taille_a": "N/C",
           "combattant_b": "Hideyuki Watanabe",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Mi-mouches (-48,99 kg)",
+          "categorie_kg": "Poids coqs (-53,5 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "Éliminatoire mondiale WBC. Un choc tactique entre deux boxeurs visant le sommet."
+          "enjeu_et_analyse": "Place de challenger officiel IBF en jeu entre les deux boxeurs japonais."
+        }
+      ]
+    },
+    {
+      "nom_gala": "Kazuto Ioka vs. Reymart Gaballo",
+      "promoteur": "Teiken Promotions",
+      "date_iso": "2026-12-31",
+      "date_paris": "Jeudi 31/12/2026",
+      "lieu": "Ota City General Gymnasium, Tokyo, Japon",
+      "url_officielle": "https://boxmob.jp/sp/schedule/",
+      "poster_url": "logos/teiken.svg",
+      "heure_debut_paris": "08h00",
+      "heure_ringwalk_paris": "vers 12h00",
+      "diffuseur_origine": "ABEMA / TBS",
+      "diffuseur_france": "N/C",
+      "enjeu_principal": "Combat éliminatoire mondial WBC des poids mi-mouches (-48,9 kg)",
+      "presentation": "Grande réunion traditionnelle de la Saint-Sylvestre au Japon avec le multiple champion Kazuto Ioka en vedette.",
+      "combats": [
+        {
+          "statut": "Main Event",
+          "combattant_a": "Kazuto Ioka",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Reymart Gaballo",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Mi-mouches (-48,9 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Le redoutable Kazuto Ioka affronte Reymart Gaballo pour un spot de challenger WBC."
+        },
+        {
+          "statut": "Co-Main Event",
+          "combattant_a": "Yudai Ozaki",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Alvin Magrama",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids mouches (-50,8 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Combat pour un titre mondial WBA vacant des poids mouches."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Daiya Kira",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Juan Carlos Vargas",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Super-coqs (-55,3 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Titre OPBF en jeu."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Akane Fujiwara",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Piyarak Saenthongglan",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids mouches (-50,8 kg)",
+          "rounds": "8 rounds",
+          "enjeu_et_analyse": "Combat féminin international."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Daigo Higa",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Yonnaikel London",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids coqs (-53,5 kg)",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Choc explosif chez les coqs."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Masataka Taniguchi",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Erick Rosa",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Super-mouches (-52,1 kg)",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Tournoi éliminatoire japonais."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Kantaro Shigesato",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Ryusei Baba",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids plumes (-57,1 kg)",
+          "rounds": "8 rounds",
+          "enjeu_et_analyse": "Duel d'espoirs locaux."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Kunihiro Okuni",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Alex Santisima",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Mi-mouches (-48,9 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Affrontement international relevé."
         }
       ]
     }
   ],
   "ufc": [],
-  "rizin": [],
+  "rizin": [
+    {
+      "nom_gala": "株式会社トップ presents 超RIZIN.6 師走の尾張名古屋下剋上祭り",
+      "promoteur": "Rizin",
+      "date_iso": "2026-12-31",
+      "date_paris": "Nuit du Jeudi 31/12 au Vendredi 01/01/2027",
+      "lieu": "Nagoya, Japon",
+      "url_officielle": "https://jp.rizinff.com/",
+      "poster_url": "logos/rizin.png",
+      "heure_debut_paris": "06h00",
+      "heure_ringwalk_paris": "vers 12h00",
+      "diffuseur_origine": "RIZIN 100 CLUB / U-NEXT",
+      "diffuseur_france": "N/C",
+      "enjeu_principal": "Titre mondial RIZIN des poids légers (-70,3 kg)",
+      "presentation": "Le gala de fin d'année du RIZIN se tient à Nagoya avec une carte massive de 19 combats. Le Main Event oppose le champion Gustavo à la star japonaise Mikuru Asakura pour la ceinture des poids légers.",
+      "combats": [
+        {
+          "statut": "Main Event",
+          "combattant_a": "Luiz Gustavo",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Mikuru Asakura",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids légers (-70,3 kg)",
+          "rounds": "3 rounds",
+          "enjeu_et_analyse": "Combat pour le titre mondial des poids légers. Asakura cherche à venger sa défaite passée contre le champion brésilien."
+        },
+        {
+          "statut": "Co-Main Event",
+          "combattant_a": "Vugar Karamov",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Kyoji Akimoto",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids plumes (-65,8 kg)",
+          "rounds": "3 rounds",
+          "enjeu_et_analyse": "Duel pour le titre poids plumes. Akimoto tente de détrôner le champion en titre."
+        },
+        {
+          "statut": "Main Card",
+          "combattant_a": "Tomotaro Muramoto",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Arsen Yamamoto",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids mouches (-56,7 kg)",
+          "rounds": "3 rounds",
+          "enjeu_et_analyse": "Choc entre le champion DEEP et Yamamoto."
+        }
+      ]
+    }
+  ],
   "bkfc": [],
   "glory": []
 }
