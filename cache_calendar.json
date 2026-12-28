@@ -1,35 +1,6 @@
 {
   "boxe-monde": [
     {
-      "nom_gala": "Zuffa Boxing 15: Edgar Berlanga vs. Connor Coyle",
-      "promoteur": "Zuffa Boxing",
-      "date_iso": "2026-12-26",
-      "date_paris": "Nuit du Samedi 26/12 au Dimanche 27/12/2026",
-      "lieu": "The Chelsea at The Cosmopolitan, Las Vegas, USA",
-      "url_officielle": "https://www.ufc.com/zuffaboxing",
-      "poster_url": "logos/zuffa%20boxing.webp",
-      "heure_debut_paris": "02h00",
-      "heure_ringwalk_paris": "vers 05h00",
-      "diffuseur_origine": "Paramount+",
-      "diffuseur_france": "UFC Fight Pass",
-      "enjeu_principal": "Combat poids super-moyens (-76,2 kg)",
-      "presentation": "Zuffa Boxing ouvre l'année 2027 avec un choc entre l'ancien prétendant au titre Edgar Berlanga et l'invaincu Connor Coyle. Berlanga cherche à se relancer vers une opportunité mondiale tandis que Coyle veut confirmer son statut d'espoir montant.",
-      "combats": [
-        {
-          "statut": "Main Event",
-          "combattant_a": "Edgar Berlanga",
-          "palmares_a": "24-2-0, 19 KOs",
-          "taille_a": "1m85",
-          "combattant_b": "Connor Coyle",
-          "palmares_b": "23-0-0, 10 KOs",
-          "taille_b": "1m80",
-          "categorie_kg": "Super-moyens (-76,2 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Duel de styles entre la puissance de Berlanga et la technique invaincue de Coyle."
-        }
-      ]
-    },
-    {
       "nom_gala": "Daiya Kira vs. Jean Carlos Vargas",
       "promoteur": "U-NEXT Boxing",
       "date_iso": "2026-12-31",
@@ -109,19 +80,19 @@
   ],
   "boxe-japon": [
     {
-      "nom_gala": "Yoshida vs. Watanabe - IBF World Bantamweight Eliminator",
+      "nom_gala": "Phoenix Battle: Yoshida Kyotaro vs. Watanabe Hideyuki",
       "promoteur": "Ohashi Promotions",
       "date_iso": "2026-12-29",
       "date_paris": "Mardi 29/12/2026",
-      "lieu": "Japon",
-      "url_officielle": "https://boxmob.jp/",
+      "lieu": "Korakuen Hall, Tokyo, Japon",
+      "url_officielle": "https://boxmob.jp/sp/schedule/",
       "poster_url": "logos/ohashi.png",
       "heure_debut_paris": "10h00",
-      "heure_ringwalk_paris": "vers 12h00",
+      "heure_ringwalk_paris": "vers 13h00",
       "diffuseur_origine": "Lemino",
-      "diffuseur_france": "N/C",
-      "enjeu_principal": "Combat éliminatoire IBF des poids coqs (-53,5 kg)",
-      "presentation": "Gala majeur au Japon avec un combat éliminatoire IBF crucial pour la course au titre mondial des poids coqs.",
+      "diffuseur_france": "Aucun",
+      "enjeu_principal": "Éliminatoire IBF des poids coqs (-53,5 kg)",
+      "presentation": "Un combat crucial pour le classement mondial IBF des poids coqs. Le vainqueur se rapprochera d'une opportunité pour le titre mondial.",
       "combats": [
         {
           "statut": "Main Event",
@@ -133,24 +104,24 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids coqs (-53,5 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat éliminatoire officiel pour la place de numéro 2 mondial IBF chez les poids coqs."
+          "enjeu_et_analyse": "Éliminatoire IBF pour la 2ème place mondiale."
         }
       ]
     },
     {
-      "nom_gala": "Ioka vs. Gabaryo & New Year's Eve Special Boxing",
+      "nom_gala": "New Year's Eve Boxing: Ioka Kazuto vs. Reymart Gaballo",
       "promoteur": "Teiken Promotions",
       "date_iso": "2026-12-31",
       "date_paris": "Jeudi 31/12/2026",
-      "lieu": "Ota City General Gymnasium, Tokyo, Japon",
-      "url_officielle": "https://boxmob.jp/",
+      "lieu": "EBARA WAVE Arena Ota, Tokyo, Japon",
+      "url_officielle": "https://boxmob.jp/sp/schedule/",
       "poster_url": "logos/teiken.svg",
       "heure_debut_paris": "08h00",
-      "heure_ringwalk_paris": "vers 13h00",
-      "diffuseur_origine": "ABEMA / TBS",
-      "diffuseur_france": "N/C",
-      "enjeu_principal": "Eliminatoire mondial WBC et championnats multiples le soir du réveillon au Japon",
-      "presentation": "Traditionnel gala de fin d'année au Japon réunissant des affiches de premier plan avec Kazuto Ioka, Daigo Higa et plusieurs combats internationaux.",
+      "heure_ringwalk_paris": "vers 12h00",
+      "diffuseur_origine": "Prime Video Japan",
+      "diffuseur_france": "Aucun",
+      "enjeu_principal": "Éliminatoire WBC des poids mi-mouches (-49 kg)",
+      "presentation": "Le traditionnel gala de fin d'année au Japon met en vedette l'ancien champion du monde Ioka Kazuto. Un événement majeur pour la hiérarchie des poids légers.",
       "combats": [
         {
           "statut": "Main Event",
@@ -160,57 +131,81 @@
           "combattant_b": "Reymart Gaballo",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Poids mi-mouches (-48,9 kg)",
+          "categorie_kg": "Poids mi-mouches (-49 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "Combat de séléction mondiale WBC des poids mi-mouches entre deux redoutables techniciens."
+          "enjeu_et_analyse": "Combat éliminatoire pour le titre mondial WBC."
         },
         {
           "statut": "Co-Main Event",
-          "combattant_a": "Alvin Magrama",
+          "combattant_a": "Alvin Magramo",
           "palmares_a": "N/C",
           "taille_a": "N/C",
-          "combattant_b": "Yuto Ozaki",
+          "combattant_b": "Yuji Ozaki",
           "palmares_b": "N/C",
           "taille_b": "N/C",
           "categorie_kg": "Poids mouches (-50,8 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "Combat pour le titre mondial WBA vacant des poids mouches."
+          "enjeu_et_analyse": "Combat pour le titre mondial WBA vacant."
         },
         {
-          "statut": "Main Card",
+          "statut": "Undercard",
           "combattant_a": "Daiya Kira",
           "palmares_a": "N/C",
           "taille_a": "N/C",
-          "combattant_b": "Juan Carlos Vargas",
+          "combattant_b": "Jancarlos Vargas",
           "palmares_b": "N/C",
           "taille_b": "N/C",
           "categorie_kg": "Poids super-coqs (-55,3 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "Titre OPBF en jeu"
+          "enjeu_et_analyse": "Titre OPBF en jeu."
         },
         {
-          "statut": "Main Card",
+          "statut": "Undercard",
           "combattant_a": "Daigo Higa",
           "palmares_a": "N/C",
           "taille_a": "N/C",
-          "combattant_b": "Yonnykel London",
+          "combattant_b": "Yonnaiquel London",
           "palmares_b": "N/C",
           "taille_b": "N/C",
           "categorie_kg": "Poids coqs (-53,5 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Choc explosif en coqs"
+          "enjeu_et_analyse": "Combat de prestige."
         },
         {
-          "statut": "Main Card",
+          "statut": "Undercard",
           "combattant_a": "Erick Rosa",
           "palmares_a": "N/C",
           "taille_a": "N/C",
           "combattant_b": "Masataka Taniguchi",
           "palmares_b": "N/C",
           "taille_b": "N/C",
-          "categorie_kg": "Poids mi-mouches (-48,9 kg)",
+          "categorie_kg": "Poids mi-mouches (-49 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Duel entre anciens champions"
+          "enjeu_et_analyse": "Choc international."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Alex Santisima",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Inoue Takuma",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids super-mouches (-52,2 kg)",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Éliminatoire japonaise."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Kantaro Shigesato",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Ryusei Baba",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids mi-mouches (-49 kg)",
+          "rounds": "12 rounds",
+          "enjeu_et_analyse": "Unification des titres mondiaux."
         },
         {
           "statut": "Main Card",
@@ -223,18 +218,6 @@
           "categorie_kg": "Poids super-mouches (-52,2 kg)",
           "rounds": "10 rounds",
           "enjeu_et_analyse": "Test international important"
-        },
-        {
-          "statut": "Prelims",
-          "combattant_a": "Kantaro Shigesato",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Ryusei Baba",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids mi-mouches (-48,9 kg)",
-          "rounds": "8 rounds",
-          "enjeu_et_analyse": "Tournoi espoirs"
         },
         {
           "statut": "Undercard",
@@ -278,31 +261,43 @@
   "ufc": [],
   "rizin": [
     {
-      "nom_gala": "Chō RIZIN.6: Shiwasu no Owari Nagoya Gekokujō Matsuri",
+      "nom_gala": "株式会社トップ presents 超RIZIN.6 師走の尾張名古屋下剋上祭り",
       "promoteur": "Rizin",
       "date_iso": "2026-12-31",
       "date_paris": "Jeudi 31/12/2026",
-      "lieu": "Vantelin Dome Nagoya, Nagoya, Japon",
+      "lieu": "Nagoya, Japon",
       "url_officielle": "https://jp.rizinff.com/",
       "poster_url": "logos/rizin.png",
-      "heure_debut_paris": "07h00",
+      "heure_debut_paris": "08h00",
       "heure_ringwalk_paris": "vers 13h00",
-      "diffuseur_origine": "RIZIN 100 CLUB / ABEMA",
-      "diffuseur_france": "FITE / RIZIN PPV",
-      "enjeu_principal": "Gala de fin d'année majeur avec combats de championnats et affichages de stars",
-      "presentation": "Le Rizin présente son grand événement de fin d'année à Nagoya avec de multiples combats de championnat, bien que le combat vedette initial entre Mikuru Asakura et Luiz Gustavo ait dû être annulé suite à la blessure de Gustavo.",
+      "diffuseur_origine": "ABEMA / RIZIN PPV",
+      "diffuseur_france": "RIZIN 100 CLUB",
+      "enjeu_principal": "Gala de fin d'année majeur avec plusieurs combats de championnats",
+      "presentation": "Le Rizin présente son grand événement traditionnel du réveillon du Nouvel An à Nagoya. Suite à l'annulation du combat principal entre Mikuru Asakura et Luiz Gustavo en raison d'une blessure, la carte reste riche en confrontations de premier plan.",
       "combats": [
         {
           "statut": "Main Event",
           "combattant_a": "Mikuru Asakura",
           "palmares_a": "N/C",
-          "taille_a": "N/C",
+          "taille_a": "1m77",
           "combattant_b": "Luiz Gustavo",
           "palmares_b": "N/C",
           "taille_b": "N/C",
           "categorie_kg": "Légers (-70,3 kg)",
           "rounds": "3 rounds",
-          "enjeu_et_analyse": "Combat annulé en raison d'une blessure de Gustavo."
+          "enjeu_et_analyse": "Combat annulé suite à une blessure de dernière minute de Luiz Gustavo."
+        },
+        {
+          "statut": "Co-Main Event",
+          "combattant_a": "Khabibulla Shaidulaev",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Kyoma Akimoto",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids plumes (-65,8 kg)",
+          "rounds": "3 rounds",
+          "enjeu_et_analyse": "Championnat poids plumes très attendu entre le champion en titre et le jeune prodige japonais."
         },
         {
           "statut": "Co-Main Event",
