@@ -109,19 +109,19 @@
       ]
     },
     {
-      "nom_gala": "Kazuto Ioka vs. Reymart Gaballo",
-      "promoteur": "Ohashi Promotions",
+      "nom_gala": "Ioka vs. Gaballo - Grand Gala de Fin d'Année au Japon",
+      "promoteur": "Teiken Promotions",
       "date_iso": "2026-12-31",
       "date_paris": "Jeudi 31/12/2026",
       "lieu": "EBARA WAVE, Ota City General Gymnasium, Tokyo, Japon",
-      "url_officielle": "https://boxmob.jp/",
+      "url_officielle": "https://boxmob.jp/sp/schedule/",
       "poster_url": "logos/ohashi.png",
-      "heure_debut_paris": "09h00",
-      "heure_ringwalk_paris": "vers 13h00",
-      "diffuseur_origine": "Lemino",
+      "heure_debut_paris": "08h00",
+      "heure_ringwalk_paris": "vers 12h30",
+      "diffuseur_origine": "ABEMA / Lemino",
       "diffuseur_france": "N/C",
-      "enjeu_principal": "WBA World Flyweight Title Vacant",
-      "presentation": "Un grand gala de fin d'année au Japon avec plusieurs combats majeurs pour des titres mondiaux et éliminatoires, mené par le multiple champion Kazuto Ioka.",
+      "enjeu_principal": "Éliminatoire IBF mondial et duels internationaux de prestige",
+      "presentation": "Gala traditionnel de la Saint-Sylvestre au Japon réunissant des stars mondiales et des combats de classe internationale à Tokyo.",
       "combats": [
         {
           "statut": "Main Event",
@@ -133,43 +133,19 @@
           "taille_b": "1m68",
           "categorie_kg": "Poids mouches (-50,8 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "Combat pour le titre mondial vacant WBA des poids mouches entre l'expérimenté Ioka et le redoutable puncheur philippin Gaballo."
+          "enjeu_et_analyse": "Combat au sommet pour relancer la carrière de l'ancien champion face à un redoutable puncheur."
         },
         {
           "statut": "Co-Main Event",
-          "combattant_a": "Alvin Magrama",
+          "combattant_a": "Alvin Magrange",
           "palmares_a": "N/C",
           "taille_a": "N/C",
-          "combattant_b": "Yuto Ozaki",
+          "combattant_b": "Yudi Ozaki",
           "palmares_b": "N/C",
           "taille_b": "N/C",
           "categorie_kg": "Poids coqs (-53,5 kg)",
           "rounds": "12 rounds",
-          "enjeu_et_analyse": "Éliminatoire mondiale IBF des poids coqs mettant aux prises Magrama et Ozaki pour une chance au titre."
-        },
-        {
-          "statut": "Main Card",
-          "combattant_a": "Daigo Higa",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Yonnykel London",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids coqs (-53,5 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Choc international explosif."
-        },
-        {
-          "statut": "Main Card",
-          "combattant_a": "Erick Rosa",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Masataka Taniguchi",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "Poids mi-mouches (-48,9 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Affrontement de haut niveau entre ex-champions."
+          "enjeu_et_analyse": "Eliminatoire officiel IBF des poids coqs."
         },
         {
           "statut": "Undercard",
@@ -185,6 +161,30 @@
         },
         {
           "statut": "Undercard",
+          "combattant_a": "Daigo Higa",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Yonnaikel London",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids coqs (-53,5 kg)",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Choc explosif."
+        },
+        {
+          "statut": "Undercard",
+          "combattant_a": "Erick Rosa",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Masataka Taniguchi",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids mi-mouches (-48,9 kg)",
+          "rounds": "10 rounds",
+          "enjeu_et_analyse": "Duel d'anciens champions du monde."
+        },
+        {
+          "statut": "Undercard",
           "combattant_a": "Alex Santisima",
           "palmares_a": "N/C",
           "taille_a": "N/C",
@@ -193,7 +193,7 @@
           "taille_b": "N/C",
           "categorie_kg": "Poids super-mouches (-52,2 kg)",
           "rounds": "10 rounds",
-          "enjeu_et_analyse": "Combat éliminatoire japonais."
+          "enjeu_et_analyse": "Revanche très attendue."
         },
         {
           "statut": "Undercard",
@@ -204,8 +204,8 @@
           "palmares_b": "N/C",
           "taille_b": "N/C",
           "categorie_kg": "Poids mi-mouches (-48,9 kg)",
-          "rounds": "10 rounds",
-          "enjeu_et_analyse": "Duel intense entre espoirs."
+          "rounds": "8 rounds",
+          "enjeu_et_analyse": "affrontement national prometteur."
         },
         {
           "statut": "Undercard",
@@ -264,17 +264,41 @@
       "nom_gala": "超RIZIN.6 師走の尾張名古屋下剋上祭り",
       "promoteur": "Rizin",
       "date_iso": "2026-12-31",
-      "date_paris": "Jeudi 31/12/2026",
-      "lieu": "Aichi, Japon",
+      "date_paris": "Nuit du Jeudi 31/12 au Vendredi 01/01/2027",
+      "lieu": "Nagoya, Japon",
       "url_officielle": "https://jp.rizinff.com/",
       "poster_url": "logos/rizin.png",
-      "heure_debut_paris": "08h00",
-      "heure_ringwalk_paris": "vers 13h00 (estimation)",
-      "diffuseur_origine": "RIZIN PPV",
-      "diffuseur_france": "RIZIN PPV",
-      "enjeu_principal": "Choc au sommet en MMA et tournant pour la catégorie poids coqs",
-      "presentation": "Le Rizin présente son grand événement traditionnel du réveillon du Nouvel An 2026 en direct du Japon, marquant un temps fort de fin d'année pour le MMA international.",
+      "heure_debut_paris": "06h00",
+      "heure_ringwalk_paris": "vers 12h00",
+      "diffuseur_origine": "RIZIN 100 CLUB / U-NEXT",
+      "diffuseur_france": "FITE / TrillerTV",
+      "enjeu_principal": "Championnat du monde RIZIN des poids plumes",
+      "presentation": "Le RIZIN clôture l'année 2026 avec un événement majeur à Nagoya. Le combat principal oppose le prodige montant Kyoma Akimoto au champion dominant Vugar Keramov pour le titre mondial des poids plumes.",
       "combats": [
+        {
+          "statut": "Main Event",
+          "combattant_a": "Kyoma Akimoto",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Vugar Keramov",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids plumes (-66 kg)",
+          "rounds": "3 rounds",
+          "enjeu_et_analyse": "Combat pour le titre mondial. Akimoto tente de renverser le champion Keramov, connu pour sa lutte et son grappling oppressant."
+        },
+        {
+          "statut": "Main Card",
+          "combattant_a": "Genji Umeno",
+          "palmares_a": "N/C",
+          "taille_a": "N/C",
+          "combattant_b": "Ryotaro Ihara",
+          "palmares_b": "N/C",
+          "taille_b": "N/C",
+          "categorie_kg": "Poids coqs (-61 kg)",
+          "rounds": "3 rounds",
+          "enjeu_et_analyse": "Choc de kickboxing entre deux spécialistes."
+        },
         {
           "statut": "Main Event",
           "combattant_a": "Khabib Nurmagomedov (remplaçant potentiel / Invaincu)",
@@ -286,18 +310,6 @@
           "categorie_kg": "-61,0 kg",
           "rounds": "3 rounds",
           "enjeu_et_analyse": "Affrontement crucial entre la jeune garde ambitieuse et l'élite mondiale de la catégorie."
-        },
-        {
-          "statut": "Co-Main Event",
-          "combattant_a": "Genji Umeno",
-          "palmares_a": "N/C",
-          "taille_a": "N/C",
-          "combattant_b": "Ryotaro Ihara",
-          "palmares_b": "N/C",
-          "taille_b": "N/C",
-          "categorie_kg": "-61,0 kg",
-          "rounds": "3 rounds",
-          "enjeu_et_analyse": "Opposition de styles très attendue entre expérience au sommet et rivalité médiatique."
         }
       ]
     }
